@@ -88,6 +88,76 @@ h3{margin:0 0 4px;font:800 26px/1.1 "Barlow Condensed",Barlow,sans-serif}
 @media(max-width:520px){#scen{display:none}}
 @media(max-width:620px){#opts{grid-template-columns:repeat(2,minmax(0,1fr))}.mk span{display:none}.mk{padding:0 4px}}
 @media(max-height:460px){.panel{padding:14px 16px}h1{font-size:40px}.sub{margin:4px 0 10px}}
+.ph{margin:4px 0 10px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+@media(min-width:640px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pcard{background:rgba(255,255,255,.05);border:1px solid var(--line);text-align:left;padding:10px 12px;display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:0 12px;align-items:start}
+.pcard:active,.pcard:hover{background:rgba(255,255,255,.1)}
+.pcard svg{grid-row:1/4;width:52px;height:auto;display:block}
+.pcard .pg{font-size:13px;color:var(--us);font-weight:600}
+.pcard .pn{font:800 22px/1.05 "Barlow Condensed",Barlow,sans-serif}
+.pcard .pq{font-size:13px;color:var(--dim);margin-top:3px}
+.pshead{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.pspitch{flex:none;width:58px}.pspitch svg{width:58px;height:auto;display:block}
+@media(max-width:480px){.pcard{grid-template-columns:36px minmax(0,1fr);padding:10px;gap:0 9px}.pcard svg{width:36px}.pcard .pn{font-size:20px}}
+.hr{display:flex;gap:8px;align-items:flex-start}
+.pbtn{pointer-events:auto;min-height:44px;min-width:44px;display:grid;place-items:center;padding:0;color:var(--ink)}
+.pbtn svg{width:18px;height:18px;fill:currentColor}
+.pal{display:grid;gap:8px;margin-top:10px}
+.bld{width:100%;margin-bottom:10px;border-color:rgba(255,210,63,.5);background:rgba(255,210,63,.08)}
+.bld .pos{color:var(--card)}
+.bwrap{border-radius:14px;overflow:hidden;background:#1b5a2c;margin:2px 0 8px}
+#bcv{display:block;width:100%;height:300px;touch-action:none}
+.brow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.brow .ghost{flex:1 1 auto}
+.ghost:disabled{opacity:.4;cursor:default}
+.blbl{color:var(--dim);font-size:14px}
+.bchips,.sqchips{display:flex;gap:6px;overflow-x:auto;flex:1 1 160px;padding:3px}
+.fc{flex:none;min-width:44px;background:rgba(255,255,255,.08);font:800 18px "Barlow Condensed",Barlow,sans-serif}
+.fc[aria-pressed=true]{background:var(--ink);color:#0c140f}
+.bsel{min-height:48px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--dim);font-size:15px;margin:4px 0}
+.bsel b{color:var(--ink);font:800 22px/1 "Barlow Condensed",Barlow,sans-serif}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:8px 0}
+.bf{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;align-items:center}
+.bf span{color:var(--dim);font-size:14px}
+.bin,.bf select{min-height:44px;background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line);border-radius:12px;font:16px Barlow,sans-serif;padding:0 10px}
+.bf select option{color:#0c140f}
+.bin{width:76px}
+.bspf{display:flex;gap:8px;align-items:center;color:var(--dim);font-size:14px}
+#seqbar{position:fixed;left:0;right:0;bottom:0;display:none;padding:28px calc(env(safe-area-inset-right) + 12px) calc(env(safe-area-inset-bottom) + 10px) calc(env(safe-area-inset-left) + 12px);background:linear-gradient(rgba(5,12,8,0),rgba(5,12,8,.88) 40%)}
+.sqrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px;max-width:980px;margin-inline:auto}
+.sqchips{max-width:980px;margin:0 auto}
+.sqb{background:var(--panel);border:1px solid var(--line);min-width:44px;padding:0 12px;font-weight:600;font-size:15px}
+.sqb svg{width:18px;height:18px;fill:currentColor;vertical-align:-3px}
+.sqb[aria-pressed=true]{background:var(--ink);color:#0c140f}
+#sqplay{background:var(--card);color:#151a07;border:0}
+#sqscrub,#sqfov{accent-color:var(--card)}
+#sqscrub{flex:1 1 140px;min-height:44px}
+.sqlbl{font:800 20px/1 "Barlow Condensed",Barlow,sans-serif;white-space:nowrap}
+.sqseg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sqseg button{border-radius:0;background:none;padding:0 10px;font-size:15px;font-weight:600}
+.sqseg button[aria-pressed=true]{background:var(--card);color:#151a07}
+.sqfov{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--dim);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 10px;min-height:44px}
+.sqfov input{width:110px}
+.sqfov b{color:var(--ink);font-weight:600;min-width:34px}
+.pc{flex:none;width:40px;height:40px;min-height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:var(--c);color:#fff;font:800 17px/1 "Barlow Condensed",Barlow,sans-serif;padding:0}
+.pc.dk{color:#151a07}
+.pc[aria-pressed=true]{outline:3px solid var(--card);outline-offset:2px}
+#sqmini{position:fixed;left:calc(env(safe-area-inset-left) + 12px);top:calc(env(safe-area-inset-top) + 58px);width:156px;height:104px;border-radius:10px;border:1px solid var(--line);display:none;pointer-events:none}
+@media(max-width:520px){#sqmini{width:120px;height:80px;top:calc(env(safe-area-inset-top) + 10px)}.sqfov input{width:76px}}
+.dec{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.dop{display:grid;grid-template-columns:26px minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.2fr) 44px;gap:6px;align-items:center;margin:6px 0;padding:8px;border-radius:12px;background:rgba(255,255,255,.04)}
+.dop .dn{font:800 20px/1 "Barlow Condensed",Barlow,sans-serif;color:var(--card);text-align:center}
+.dop select,.dnote,.bf select{min-height:44px;background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line);border-radius:12px;font:16px Barlow,sans-serif;padding:0 8px;width:100%}
+.dop select option{color:#0c140f}
+.dop select.off{visibility:hidden}
+.dnote{grid-column:2/-1}
+.dop .v-right{border-color:var(--good);color:var(--good)}
+.dop .v-wrong{color:#ff8a80}
+.dx{padding:0}
+#dadd{width:100%}
+@media(max-width:520px){.dop{grid-template-columns:26px minmax(0,1fr) minmax(0,1fr) 44px}.dop [data-f=v]{grid-column:2/4}.dop .dx{grid-column:4;grid-row:1}}
 @media(prefers-reduced-motion:reduce){#scans.bump{animation:none}}
 </style>
 </head>
@@ -98,7 +168,7 @@ h3{margin:0 0 4px;font:800 26px/1.1 "Barlow Condensed",Barlow,sans-serif}
   <div class="chip" id="scen">Scenario</div>
   <div class="chip" id="clock"><div class="t"><span>Decide</span><span id="clockT">3.0 s</span></div><div class="bar"><div class="fill" id="fill"></div></div></div>
   <div id="tag">FREEZE</div>
-  <div class="chip" id="scans">Scans <b id="scanN">0</b></div>
+  <div class="hr"><div class="chip" id="scans">Scans <b id="scanN">0</b></div><button class="chip pbtn" id="pauseBtn" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button></div>
 </div>
 <div id="markers"></div>
 <div id="opts"></div>
@@ -106,12 +176,25 @@ h3{margin:0 0 4px;font:800 26px/1.1 "Barlow Condensed",Barlow,sans-serif}
 <div id="banner"><h2 id="bT"></h2><p id="bP"></p></div>
 
 <section class="sheet" id="menu">
-  <div class="panel">
+  <div class="panel wide">
     <h1>Pitch <span>IQ</span></h1>
     <p class="sub">Live the moment from a player's eyes. When play freezes, pick the pass before the clock runs out.</p>
     <div class="seg" id="diff" role="group" aria-label="Difficulty"></div>
+    <h3 class="ph">Choose your position</h3>
+    <div class="pgrid" id="posgrid"></div>
+    <button class="sc bld" id="openBuild"><span class="pos">Coach's board</span><span class="nm">Build your own scenario</span><span class="q">Set up formations, record a move frame by frame, set the decision, then play it as a drill from any player's eyes.</span><span class="best"><b>+</b>new</span></button>
+    <p class="small">Six positions, five scenarios each, three versions of every scenario picked at random, so the right answer changes. Left and right full-backs and centre-backs play the same situations mirrored. Pause any time with the pause button (or P on a keyboard). Best scores stay on this device.</p>
+  </div>
+</section>
+
+<section class="sheet" id="poss">
+  <div class="panel">
+    <div class="pshead">
+      <div class="pspitch" id="psPitch"></div>
+      <div><span class="pos" id="psGrp" style="color:var(--us);font-weight:600;font-size:13px"></span><h3 id="psName"></h3><p class="small" style="margin:0">Pick a scenario. Each one has three versions; a different option is best in each.</p></div>
+    </div>
     <div class="scs" id="list"></div>
-    <p class="small">Demo build: ten scenarios, each with three versions picked at random, so the right answer changes. Drag to look on a phone; mouse and WASD on a computer. Pick the Etihad or the Bernabéu on the scenario card. Best scores stay on this device.</p>
+    <div class="btns"><button class="ghost" id="psBack">&larr; Home: change position</button></div>
   </div>
 </section>
 
@@ -130,7 +213,7 @@ h3{margin:0 0 4px;font:800 26px/1.1 "Barlow Condensed",Barlow,sans-serif}
     <button class="ghost" id="motion" style="display:none;width:100%;margin-top:12px">Turn on motion look</button>
     <p class="small" id="motionMsg" role="status"></p>
     <button class="go" id="kick">Kick off</button>
-    <div class="btns"><button class="ghost" id="back1">Back to scenarios</button></div>
+    <div class="btns"><button class="ghost" id="back1">Back to scenarios</button><button class="ghost" id="home1">Home</button></div>
   </div>
 </section>
 
@@ -157,7 +240,70 @@ h3{margin:0 0 4px;font:800 26px/1.1 "Barlow Condensed",Barlow,sans-serif}
       <button class="go" id="next">Next scenario</button>
       <button class="ghost" id="watch">Watch best</button>
       <button class="ghost" id="retry">Try again</button>
-      <button class="ghost" id="toMenu">Menu</button>
+      <button class="ghost" id="toPos">Scenarios</button>
+      <button class="ghost" id="toMenu">Home</button>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="build">
+  <div class="panel wide">
+    <span class="pos" style="color:var(--card);font-weight:600;font-size:13px">Coach's board</span>
+    <h3>Build your own scenario</h3>
+    <p class="sub">Drag players into place, capture a frame, then move them again. Pick who you are, and watch the move in 3D through that player's eyes.</p>
+    <div class="seg" id="bscn" role="group" aria-label="Start from"></div>
+    <div class="bwrap"><canvas id="bcv" aria-label="Tactics board: drag players and the ball"></canvas></div>
+    <div class="brow"><span class="blbl">Frames</span><div class="bchips" id="bfr"></div></div>
+    <div class="brow"><button class="ghost" id="bcap">+ Capture frame</button><button class="ghost" id="bdel">Delete frame</button><button class="ghost" id="bplay">Preview</button><button class="ghost" id="bundo">Undo</button></div>
+    <div class="bsel" id="bsel" role="status"></div>
+    <div class="bgrid">
+      <div class="bf"><span>Us</span><select id="bfb" aria-label="Our formation"></select><button class="ghost" id="bab">Apply</button></div>
+      <div class="bf"><span>Them</span><select id="bfo" aria-label="Their formation"></select><button class="ghost" id="bao">Apply</button></div>
+    </div>
+    <div class="brow"><button class="ghost" id="baddb">+ Our player</button><button class="ghost" id="baddo">+ Their player</button><label class="bspf">Seconds per frame <input class="bin" type="number" id="bspf" min="0.3" max="5" step="0.1"></label></div>
+    <div class="dec">
+      <h3>Decision</h3>
+      <p class="small" style="margin:0 0 8px">Play runs to the freeze frame, then the clock starts and YOU choose. Set up to four options and mark the right one.</p>
+      <div class="bgrid">
+        <div class="bf"><span>Freeze</span><select id="dfz" aria-label="Freeze frame"></select><span></span></div>
+        <div class="bf"><span>Attack</span><select id="ddir" aria-label="Goal YOU attack"><option value="1">Top goal (right on wide screens)</option><option value="-1">Bottom goal (left on wide screens)</option></select><span></span></div>
+      </div>
+      <div id="dopts"></div>
+      <button class="ghost" id="dadd">+ Add option</button>
+      <p class="small" id="dmsg" role="status"></p>
+    </div>
+    <div class="btns"><button class="go" id="bdrill">Play as drill</button><button class="ghost" id="bgo">Watch in 3D</button></div>
+    <div class="btns"><button class="ghost" id="bback">Home</button><button class="ghost" id="bcopy">Copy scenario JSON</button></div>
+    <p class="small" id="bmsg">We are blue and attack up the board (to the right on wide screens). Formations apply to the frame you are on. Your board stays on this device.</p>
+  </div>
+</section>
+
+<div id="seqbar">
+  <div class="sqrow">
+    <button class="sqb" id="sqplay" aria-label="Play"></button>
+    <input type="range" id="sqscrub" min="0" max="1000" value="0" aria-label="Scrub through the move">
+    <span class="sqlbl" id="sqlbl">1 / 1</span>
+  </div>
+  <div class="sqrow">
+    <div class="sqseg" id="sqspeed" role="group" aria-label="Speed"></div>
+    <label class="sqfov">View <input type="range" id="sqfov" min="30" max="110" value="75" aria-label="View width"><b id="sqfovv">75°</b></label>
+    <button class="sqb" id="sqtrack" aria-pressed="true">Track ball</button>
+    <button class="sqb" id="sqedit">Edit board</button>
+  </div>
+  <div class="sqchips" id="sqchips" aria-label="Choose a player"></div>
+</div>
+<canvas id="sqmini" aria-hidden="true"></canvas>
+
+<section class="sheet" id="pause">
+  <div class="panel" style="max-width:420px;margin-top:12vh">
+    <span class="pos" style="color:var(--card);font-weight:600;font-size:13px">Paused</span>
+    <h3>Game paused</h3>
+    <p class="sub" id="paSub"></p>
+    <button class="go" id="paResume">Resume</button>
+    <div class="pal">
+      <button class="ghost" id="paRestart">Restart this scenario</button>
+      <button class="ghost" id="paPos">Back to scenarios</button>
+      <button class="ghost" id="paHome">Return to home page</button>
     </div>
   </div>
 </section>
@@ -176,6 +322,7 @@ const DIFF = {
   medium: {lim: 3,   slow: 1.0, sf: .4, label: 'Medium'},
   pro:    {lim: 1.8, slow: .5,  sf: .6, label: 'Pro'}
 };
+// DATA START
 const SC = [
  {id:'cm', pos:'Central midfield', name:'Receiving in the pocket', q:'Can you play forward before the press closes?', T:4.2,
   text:'1-0 up, 63rd minute. Your centre-back plays it into you between their midfield and defence. Their #6 is stepping up to press.',
@@ -193,22 +340,6 @@ const SC = [
     note:'The lane to the winger was inside their midfielder’s cover shadow. A scan to your right would have shown it.'},
    {l:'Turn and carry', k:'carry', by:'o6', end:[59,1], cut:[59,1.4], ok:0, q:15, res:'Tackled', rt:'Pressure from in front and a runner from behind.',
     note:'With a presser in front and a man arriving from behind, turning into that space is a 2 v 1 trap.'}]},
- {id:'rw', pos:'Right wing', name:'Overlapping full-back', q:'Cut inside, go alone, or release the overlap?', T:4.0,
-  text:'0-0, 30th minute. Your #8 finds you on the right touchline. Your full-back is starting a run outside you.',
-  you:{a:[66,20], b:[73,21]}, from:'cm',
-  pl:[['cm','us','8',[58,6],[60,6]],['rb','us','RB',[57,30],[73,31]],['st','us','9',[86,2],[92,3]],['ten','us','10',[78,-4],[84,-6]],
-      ['lw','us','LW',[80,-24],[88,-22]],['dm','us','6',[50,-4],[52,-3]],
-      ['olb','them','',[82,20],[77.5,20.5]],['olm','them','',[64,31],[67,29.5]],['oc1','them','',[92,4],[94,3.4]],['oc2','them','',[90,-6],[93,-6]],
-      ['orb','them','',[88,-20],[92,-18]],['od1','them','',[80,8],[81.5,12.5]],['od2','them','',[74,-2],[78,0]],['gk','gk','',[103,0],[102.5,0]]],
-  opts:[
-   {l:'Release the overlap', k:'pass', to:'rb', end:[83,31], ok:1, q:92, res:'In behind', rt:'Your full-back is clear with time to cross.',
-    note:'Their full-back had committed to you. The overlap was free outside him, a clean 2 v 1.'},
-   {l:'Cut inside and shoot', k:'shot', by:'od1', cut:[80.8,13.5], ok:0, q:30, res:'Blocked', rt:'Their midfielder was covering the inside.',
-    note:'Cutting in ran straight into the covering midfielder, and the angle for a shot was tight anyway.'},
-   {l:'Early cross to the #9', k:'long', to:'st', by:'oc1', cut:[93.6,3.2], ok:0, q:50, res:'Headed clear', rt:'One runner against two centre-backs.',
-    note:'An early cross to one marked striker rarely wins. Get closer to the box, or use the overlap first.'},
-   {l:'Play back to the #8', k:'pass', to:'cm', end:[61,6.5], ok:1, q:55, res:'Possession kept', rt:'Safe, but the attack slows down.',
-    note:'Nothing wrong with keeping the ball, but you gave up a 2 v 1 on the wing.'}]},
  {id:'ten', pos:'Attacking midfield', name:'Edge of the box', q:'Shoot, slip the striker in, or recycle?', T:3.8,
   text:'1-1, 81st minute. The ball comes to you 20 metres from goal. Your #9 is darting between the two centre-backs.',
   you:{a:[80,-4], b:[85,-1]}, from:'cm',
@@ -224,8 +355,8 @@ const SC = [
     note:'Safe, but it moves the ball away from goal when a central chance was there.'},
    {l:'Dribble past the #6', k:'carry', by:'od', end:[88,-2], cut:[88,-2.6], ok:0, q:20, res:'Tackled', rt:'He was already closing you down.',
     note:'Their #6 was arriving fast. Taking him on with a 2 v 1 behind him is a low-percentage play.'}]},
- {id:'gk', pos:'Centre-back', name:'Goal kick, right centre-back', q:'Beat the press from a goal kick.', T:3.6,
-  text:'0-0, 12th minute. Your keeper plays the goal kick short to you on the right of the box. Their striker is curving his press toward you.',
+ {id:'gk', pos:'Centre-back', name:'Playing out from a goal kick', q:'Beat the press from a goal kick.', T:3.6,
+  text:'0-0, 12th minute. Your keeper plays the goal kick short to you on the {r} of the box. Their striker is curving his press toward you.',
   you:{a:[6,13], b:[8,17]}, from:'ugk',
   pl:[['ugk','ugk','GK',[5,5],[5,5]],['lcb','us','LCB',[6,-13],[8,-17]],['rb','us','RB',[18,26],[24,30]],['lb','us','LB',[18,-26],[22,-29]],
       ['dm','us','6',[22,2],[20,4]],['cm','us','8',[34,10],[36,12]],['am','us','10',[36,-10],[38,-12]],['st','us','9',[52,0],[50,2]],
@@ -234,7 +365,7 @@ const SC = [
       ['m3','them','',[36,-14],[34,-14]],['d1','them','',[56,6],[54,5]],['d2','them','',[56,-6],[54,-5]],['d3','them','',[52,22],[50,22]],
       ['d4','them','',[52,-22],[50,-22]],['gk','gk','',[101,0],[101,0]]],
   opts:[
-   {l:'Play out to the right-back', k:'pass', to:'rb', end:[25,30.5], ok:1, q:92, res:'Press beaten', rt:'Your full-back has time and space down the line.',
+   {l:'Play out to the {r}-back', k:'pass', to:'rb', end:[25,30.5], ok:1, q:92, res:'Press beaten', rt:'Your full-back has time and space down the line.',
     note:'Their striker curved his run to block the pass back to the keeper, which left the full-back free outside him.'},
    {l:'Back to the keeper', k:'pass', to:'ugk', by:'s1', cut:[7.6,13], ok:0, q:30, res:'Pounced on', rt:'Their striker was already in that lane.',
     note:'Their #9 curved his run exactly to cut that pass. Going back to the keeper invites the press to win it by our goal.'},
@@ -271,25 +402,10 @@ const SC = [
     note:'The gap between their two central midfielders was wide open. One firm pass took six players out of the game.'},
    {l:'Short to the #6', k:'pass', to:'dm', by:'f2', cut:[40.8,2.3], ok:0, q:40, res:'Pressed', rt:'Their strikers collapse on him.',
     note:'The #6 was standing between their two strikers. Even if it arrives, he receives with pressure on his back.'},
-   {l:'Wide to the right-back', k:'pass', to:'rb', end:[44.5,30], ok:1, q:55, res:'Possession kept', rt:'Safe, but their block stays intact.',
+   {l:'Wide to the {r}-back', k:'pass', to:'rb', end:[44.5,30], ok:1, q:55, res:'Possession kept', rt:'Safe, but their block stays intact.',
     note:'Going wide lets their midfield stay compact. The forward pass was on.'},
    {l:'Long ball to the #9', k:'long', to:'st', by:'d1', cut:[70.5,1.5], ok:0, q:45, res:'Cleared', rt:'Their centre-back wins the header.',
     note:'Skipping midfield turns it into a 50-50 when a clean line-breaking pass was there.'}]},
- {id:'w1', pos:'Right wing', name:'One v one, then the cross', q:'Cut-back, back post or near post?', T:4.0, dribble:1,
-  text:'2-1 down, 77th minute. You are running at their left-back with the ball. Beat him to the byline, then pick your delivery.',
-  you:{a:[78,26], b:[99,22]},
-  pl:[['am','us','10',[80,2],[89,6]],['st','us','9',[88,-4],[100,-6]],['lw','us','LW',[84,-18],[98,-12]],['cm','us','8',[70,8],[78,10]],
-      ['fb','them','',[86,22],[97,23.5]],['cb1','them','',[92,4],[100,4]],['cb2','them','',[92,-4],[100,-3.5]],['dm','them','',[82,6],[96,3]],
-      ['fb2','them','',[90,-14],[97,-10]],['m2','them','',[76,-6],[84,-4]],['gk','gk','',[102,0],[103,2]]],
-  opts:[
-   {l:'Cut it back to the #10', k:'pass', to:'am', end:[89.5,6.2], ok:1, q:92, res:'Cut-back on', rt:'Your #10 arrives unmarked on the penalty spot.',
-    note:'Their defenders all ran toward their own goal. The space they left behind them, around the penalty spot, was the best place to put the ball.'},
-   {l:'Chip it to the back post', k:'chip', to:'lw', end:[98.5,-11.5], ok:1, q:72, res:'Back-post header', rt:'Your winger gets a header on goal.',
-    note:'A good option: the back post was only lightly covered. The cut-back was even better, with a free shot from 12 metres.'},
-   {l:'Drive it near post', k:'pass', to:'st', by:'cb1', cut:[100,5], ok:0, q:40, res:'Cleared', rt:'Their centre-back got to the near post first.',
-    note:'Two defenders were guarding the near post. A low drive there rarely gets through.'},
-   {l:'Shoot from the angle', k:'shot', by:'gk', cut:[103.4,3], ok:0, q:25, res:'Saved', rt:'The keeper had the near post covered.',
-    note:'From the byline the angle is tiny. Your teammates were in far better positions.'}]},
  {id:'ck', pos:'Defensive midfield', name:'Check to the keeper', q:'One touch through their press.', T:3.4,
   text:'0-0, 20th minute. You drop toward your keeper to give him an option. Their forwards are pressing, and your right centre-back has split wide.',
   you:{a:[18,1], b:[13,0]}, from:'ugk',
@@ -333,7 +449,7 @@ const SC = [
     note:'Their back line was high with acres behind it, and nobody was pressing you. The run in behind was the quickest way to goal.'},
    {l:'Into the #8', k:'pass', to:'cm', by:'p2', cut:[50.5,4.7], ok:0, q:40, res:'Intercepted', rt:'He was marked from behind.',
     note:'Your #8 had a man tight on his back. The pass into him was the one they wanted you to play.'},
-   {l:'Out to the right-back', k:'pass', to:'rb', end:[52.5,30], ok:1, q:55, res:'Possession kept', rt:'Safe, but the chance in behind is gone.',
+   {l:'Out to the {r}-back', k:'pass', to:'rb', end:[52.5,30], ok:1, q:55, res:'Possession kept', rt:'Safe, but the chance in behind is gone.',
     note:'Fine to keep the ball, but the moment to hit the run lasts about a second.'},
    {l:'Carry into midfield', k:'carry', by:'p1', end:[52,9.5], cut:[51.6,9.8], ok:0, q:25, res:'Tackled', rt:'Their midfielder was already closing.',
     note:'Carrying into a pressing midfielder gives them the ball high up the pitch. The pass over the top was on.'}]}
@@ -348,14 +464,6 @@ const VARS = {
   {move:{o8:{b:[62,-4.5]}},
    opts:{0:{ok:0, by:'o8', cut:[62,-2.9], q:35, res:'Intercepted', rt:'Their #8 was marking the #10.', note:'Their midfield squeezed into the middle and their #8 was right on your #10.'},
          1:{q:90, res:'Switch lands', rt:'Your winger is one v one with space.', note:'Their midfield squeezed into the middle, which shut both inside lanes. The switch to the free winger was the way out.'}}}],
- rw: [
-  {move:{olm:{b:[79,29]}, oc1:{b:[96,8]}},
-   opts:{0:{ok:0, by:'olm', cut:[80.2,28], q:35, res:'Cut out', rt:'Their winger tracked the overlap.', note:'Their winger ran all the way back with your full-back, so the overlap was covered.'},
-         2:{ok:1, end:[93,3], q:88, res:'Free header', rt:'Your #9 rises unmarked.', note:'Their full-back stayed with the overlap and their centre-back got pulled across. The early cross found your #9 alone.'},
-         3:{q:50}}},
-  {move:{olm:{b:[79,29]}},
-   opts:{0:{ok:0, by:'olm', cut:[80.2,28], q:35, res:'Cut out', rt:'Their winger tracked the overlap.', note:'Their winger tracked the overlap, so the 2 v 1 never happened.'},
-         3:{q:82, res:'Smart reset', rt:'You keep the ball and switch the play.', note:'Their full-back had help and every forward option was covered. Keeping the ball to switch the play was the smart choice.'}}}],
  ten: [
   {move:{oc1:{b:[97,2]}, oc2:{b:[98,6]}, od:{b:[91,-5.5]}},
    opts:{0:{ok:0, by:'oc1', cut:[97.5,1.9], q:40, res:'Cut out', rt:'Their centre-back had closed the gap.', note:'Both centre-backs dropped and closed the gap the #9 was running into.'},
@@ -393,14 +501,6 @@ const VARS = {
    opts:{0:{ok:0, by:'m1', cut:[53,1.9], q:35, res:'Intercepted', rt:'Their midfielder was right on your #8.', note:'They pushed up to press, and your #8 had a man right on him.'},
          2:{q:50},
          3:{ok:1, end:[76,1], q:86, res:'In behind', rt:'Your #9 is through on goal.', note:'They pushed everyone up to press, which left a huge space behind their back line for your #9 to run into.'}}}],
- w1: [
-  {move:{dm:{b:[90,6]}, fb2:{b:[96,-4]}},
-   opts:{0:{ok:0, by:'dm', cut:[91,8.6], q:40, res:'Cut out', rt:'Their #6 tracked your #10.', note:'Their #6 tracked your #10 all the way to the penalty spot.'},
-         1:{q:90, res:'Back-post header', rt:'Your winger heads it in at the back post.', note:'Their #6 tracked your #10 and their back-post defender got sucked in. The chip to the back post was free.'}}},
-  {move:{dm:{b:[90,6]}, st:{b:[97,7]}, cb1:{b:[100,2]}},
-   opts:{0:{ok:0, by:'dm', cut:[91,8.6], q:40, res:'Cut out', rt:'Their #6 tracked your #10.', note:'Their #6 tracked your #10 to the penalty spot.'},
-         1:{ok:0, by:'fb2', cut:[98,-11], q:45, res:'Headed clear', rt:'Their full-back was marking the back post.', note:'Their full-back was right with your winger at the back post.'},
-         2:{ok:1, end:[98.5,7.5], q:86, res:'Near-post flick', rt:'Your #9 gets in front of his marker.', note:'Your #9 attacked the near post ahead of his marker, and the cut-back was covered. A hard, low ball to the near post was the one.'}}}],
  ck: [
   {move:{f1:{b:[17,3]}, f2:{b:[14,9]}},
    opts:{0:{ok:0, by:'f2', cut:[13.8,9], q:35, res:'Intercepted', rt:'Their forward was standing in the gap.', note:'Both of their forwards shifted across to our right and closed that gap.'},
@@ -429,7 +529,356 @@ const VARS = {
          2:{q:50},
          3:{ok:1, end:[56,9], q:86, res:'Space to drive into', rt:'Nobody steps out, so you carry it into midfield.', note:'Nobody pressed you and every pass was covered. Driving into the space forces one of their players to step out, and that opens a pass.'}}}]
 };
-for (const s of SC) s.vars = VARS[s.id] || [];
+const SC2 = [
+ // ===== FULL-BACK (authored as right-back; left-back is the mirror) =====
+ {id:'fb1', name:'Pressed by their winger', q:'Inside, down the line, or reset?', T:3.8,
+  text:'0-0, 15th minute. Your {r} centre-back plays it out to you near your own box. Their winger is sprinting at you.',
+  you:{a:[20,26], b:[22,29]}, from:'rcb',
+  pl:[['ugk','ugk','GK',[4,0],[4,0]],['rcb','us','RCB',[12,10],[12,12]],['lcb','us','LCB',[12,-10],[12,-12]],['dm','us','6',[26,6],[28,10]],
+      ['cm','us','8',[40,8],[42,6]],['rw','us','RW',[40,30],[44,31]],['st','us','9',[55,0],[57,2]],['lb','us','LB',[24,-28],[26,-28]],
+      ['ow','them','',[36,26],[28,29]],['o9','them','',[24,0],[20,6]],['om1','them','',[34,12],[33,14]],['om2','them','',[36,-4],[35,-2]],
+      ['ofb','them','',[50,28],[48,30]],['ocb','them','',[60,4],[59,4]],['ocb2','them','',[60,-8],[59,-8]],['gk','gk','',[100,0],[100,0]]],
+  opts:[
+   {l:'Inside to the #6', k:'pass', to:'dm', ok:1, q:92, res:'Press beaten', rt:'Your #6 turns into midfield.',
+    note:'Their winger pressed you head on, which blocks the line but leaves the inside open behind him. One pass took him out of the game.'},
+   {l:'Down the line to the {RW}', k:'pass', to:'rw', by:'ow', ok:0, q:30, res:'Blocked', rt:'Their winger was standing in the lane.',
+    note:'Their winger came straight at you along the touchline. The pass down the line went into him.'},
+   {l:'Back to the {RCB}', k:'pass', to:'rcb', ok:1, q:55, res:'Possession kept', rt:'Safe, but their press goes again.',
+    note:'Safe, but their striker is already curving toward your centre-back, so the press keeps going.'},
+   {l:'Long ball to the #9', k:'long', to:'st', by:'ocb', ok:0, q:45, res:'Won in the air', rt:'Their centre-back heads it back.',
+    note:'A long ball turns it into a 50-50. The pass inside beat the press on the floor.'}]},
+ {id:'fb2', name:'Wide in the final third', q:'Find the #10, cross early, or go to the byline?', T:3.8,
+  text:'1-1, 70th minute. You overlapped, and your {r} winger has cut inside and laid it back out to you, 30 metres from goal.',
+  you:{a:[70,30], b:[76,29]}, from:'rw',
+  pl:[['rw','us','RW',[74,20],[78,18]],['st','us','9',[88,0],[94,2]],['ten','us','10',[80,6],[86,10]],['lw','us','LW',[86,-20],[95,-14]],
+      ['cm','us','8',[66,4],[72,6]],
+      ['ofb','them','',[80,26],[82,27]],['ow','them','',[70,22],[72,27]],['oc1','them','',[92,4],[97,3]],['oc2','them','',[92,-6],[96,-4]],
+      ['ofb2','them','',[92,-18],[96,-12]],['odm','them','',[84,4],[90,5]],['gk','gk','',[103,0],[103,0]]],
+  opts:[
+   {l:'Into the #10 at the edge of the box', k:'pass', to:'ten', ok:1, q:90, res:'Shot on', rt:'Your #10 has time to set and shoot.',
+    note:'Their #6 had dropped onto your #9, which left the edge of the box free. Your #10 was arriving into it.'},
+   {l:'Early cross to the #9', k:'long', to:'st', by:'oc1', ok:0, q:45, res:'Headed clear', rt:'Their centre-back got there first.',
+    note:'Two centre-backs against one striker. An early cross into that is a 50-50 at best.'},
+   {l:'Carry to the byline', k:'carry', end:[88,30], by:'ofb', ok:0, q:35, res:'Tackled', rt:'Their full-back was waiting for you.',
+    note:'Their full-back was set and square on the line. Running into him gave the ball away.'},
+   {l:'Back to the #8', k:'pass', to:'cm', ok:1, q:55, res:'Possession kept', rt:'Safe, but the attack stalls.',
+    note:'Fine to keep it, but there was a better ball into the danger area.'}]},
+ {id:'fb3', name:'Win it and go', q:'Carry, release the #6, or hit the winger?', T:3.4, dribble:1,
+  text:'0-0, 40th minute. You step in and win the ball near your own box. Their attack is caught upfield.',
+  you:{a:[22,24], b:[28,25]},
+  pl:[['dm','us','6',[30,4],[34,6]],['rw','us','RW',[44,28],[52,30]],['cm','us','8',[40,-4],[46,-2]],['st','us','9',[56,-2],[62,0]],
+      ['rcb','us','RCB',[14,10],[16,12]],
+      ['ow','them','',[24,28],[24,27]],['om','them','',[36,14],[36,18]],['om2','them','',[40,-10],[40,-8]],['ofb','them','',[54,26],[53,27]],
+      ['ocb','them','',[68,4],[66,4]],['ocb2','them','',[68,-8],[66,-8]],['gk','gk','',[100,0],[100,0]]],
+  opts:[
+   {l:'Carry into the space', k:'carry', end:[40,26], by:'om', ok:1, q:90, res:'Away you go', rt:'You drive into midfield and their shape is broken.',
+    note:'Nobody was in front of you. Carrying 15 metres into open grass forces their midfield to step out, and that opens the next pass.'},
+   {l:'Into the #6', k:'pass', to:'dm', ok:1, q:60, res:'Possession kept', rt:'Safe, but the counter slows.',
+    note:'Fine, but you had open space right in front of you.'},
+   {l:'Long down the line to the {RW}', k:'long', to:'rw', by:'ofb', ok:0, q:45, res:'Cut out', rt:'Their full-back reads it.',
+    note:'Your winger was still marked. Hitting it long just gives the ball back.'},
+   {l:'Back to the {RCB}', k:'pass', to:'rcb', ok:1, q:40, res:'Reset', rt:'Safe, but the chance has gone.',
+    note:'Going back lets their attackers recover. The counter was on.'}]},
+ {id:'fb4', name:'The diagonal on halfway', q:'Break the lines from the touchline.', T:4.0,
+  text:'0-0, 25th minute. Your {r} centre-back finds you on halfway. Their block is compact and your #10 is in a pocket.',
+  you:{a:[44,28], b:[48,29]}, from:'rcb',
+  pl:[['rcb','us','RCB',[34,12],[36,12]],['rw','us','RW',[62,30],[66,30]],['ten','us','10',[64,10],[66,12]],['cm','us','8',[54,4],[56,6]],
+      ['st','us','9',[76,0],[78,0]],['lb','us','LB',[50,-28],[54,-30]],
+      ['ow','them','',[56,26],[56,29.5]],['om1','them','',[60,14],[58,12]],['om2','them','',[60,2],[59,4.5]],['ofb','them','',[70,28],[68,29]],
+      ['ocb1','them','',[74,10],[73,8]],['ocb2','them','',[74,-4],[73,-3]],['ofl','them','',[72,-20],[72,-20]],['gk','gk','',[101,0],[101,0]]],
+  opts:[
+   {l:'Diagonal into the #10', k:'pass', to:'ten', ok:1, q:92, res:'Between the lines', rt:'Your #10 turns and faces their back four.',
+    note:'Their winger and #8 left a diagonal lane into the pocket. One pass took three players out.'},
+   {l:'Down the line to the {RW}', k:'pass', to:'rw', by:'ofb', ok:0, q:35, res:'Stepped in', rt:'Their full-back was tight on him.',
+    note:'Your winger had his back to goal with a man on him. That pass is the one they want you to play.'},
+   {l:'Inside to the #8', k:'pass', to:'cm', by:'om2', ok:0, q:40, res:'Intercepted', rt:'Their #6 stepped in front.',
+    note:'Your #8 was marked from the side. A pass across the pitch under pressure is risky.'},
+   {l:'Back to the {RCB}', k:'pass', to:'rcb', ok:1, q:50, res:'Possession kept', rt:'Safe, but the chance to break the lines has gone.',
+    note:'Fine to keep it, but the forward pass was on.'}]},
+ {id:'fb5', name:'Inverted full-back', q:'You have tucked inside. Where now?', T:3.8,
+  text:'0-0, 35th minute. You have tucked inside into midfield, as your coach asked. Your {r} centre-back plays it into you.',
+  you:{a:[36,16], b:[40,13]}, from:'rcb',
+  pl:[['rcb','us','RCB',[26,14],[28,16]],['lcb','us','LCB',[26,-12],[28,-12]],['dm','us','6',[40,-2],[42,-2]],['rw','us','RW',[58,30],[62,31]],
+      ['ten','us','10',[62,8],[64,6]],['st','us','9',[74,0],[76,-2]],['lw','us','LW',[60,-28],[64,-30]],
+      ['ow','them','',[52,24],[56,27]],['o9','them','',[40,4],[38,6]],['om1','them','',[54,12],[52,16]],['om2','them','',[54,-6],[54,-6]],
+      ['ofb','them','',[66,24],[64,28]],['ocb1','them','',[72,6],[72,6]],['ocb2','them','',[72,-6],[72,-6]],['ofl','them','',[68,-22],[64,-27]],['gk','gk','',[101,0],[101,0]]],
+  opts:[
+   {l:'Into the #10', k:'pass', to:'ten', ok:1, q:92, res:'Line broken', rt:'Your #10 turns between their lines.',
+    note:'Their #8 stepped toward you when you tucked in, and that opened the lane into your #10.'},
+   {l:'Out to the {RW}', k:'long', to:'rw', by:'ofb', ok:0, q:40, res:'Cut out', rt:'Their full-back was on him.',
+    note:'Their full-back was tight on your winger. The ball inside was the one.'},
+   {l:'Switch to the {LW}', k:'long', to:'lw', by:'ofl', ok:0, q:45, res:'Headed away', rt:'Their full-back was waiting.',
+    note:'A long switch to a marked winger rarely works.'},
+   {l:'Back to the {RCB}', k:'pass', to:'rcb', ok:1, q:50, res:'Possession kept', rt:'Safe, but nothing gained.',
+    note:'Safe, but the forward pass was open.'}]},
+
+ // ===== CENTRE-BACK extras (authored as right centre-back) =====
+ {id:'cb4', name:'Switch the play', q:'Their press has shifted. Find the free side.', T:3.8,
+  text:'1-0 up, 50th minute. Your #6 drops and lays it back to you. Their front three have shifted toward your side.',
+  you:{a:[32,12], b:[34,14]}, from:'dm',
+  pl:[['dm','us','6',[40,6],[38,8]],['lcb','us','LCB',[30,-12],[32,-14]],['rb','us','RB',[44,28],[48,30]],['lb','us','LB',[46,-26],[52,-30]],
+      ['cm','us','8',[52,10],[54,12]],['st','us','9',[72,0],[74,-2]],['rw','us','RW',[66,28],[68,28]],['lw','us','LW',[68,-26],[70,-26]],
+      ['f1','them','',[46,18],[42,18]],['f2','them','',[46,4],[42,8]],['f3','them','',[48,-8],[44,-4]],
+      ['m1','them','',[56,14],[55,16]],['m2','them','',[56,0],[56,2]],['m3','them','',[56,-14],[58,-12]],
+      ['ofb','them','',[62,26],[60,28]],['ofl','them','',[66,-20],[64,-22]],['d1','them','',[74,6],[74,6]],['d2','them','',[74,-6],[74,-6]],['gk','gk','',[101,0],[101,0]]],
+  opts:[
+   {l:'Diagonal switch to the {LB}', k:'long', to:'lb', ok:1, q:92, res:'Switch lands', rt:'Your full-back has the whole flank to run into.',
+    note:'Their front three shifted over to trap you on your side. One diagonal moved the ball to the free side before they could slide back.'},
+   {l:'Across to the {LCB}', k:'pass', to:'lcb', ok:1, q:60, res:'Possession kept', rt:'Safe, and the switch is still on next.',
+    note:'A good safe pass, but it takes a second longer. The diagonal went straight to the free side.'},
+   {l:'Down the line to the {RB}', k:'pass', to:'rb', by:'f1', ok:0, q:30, res:'Intercepted', rt:'Their winger was in the lane.',
+    note:'Everything on your side was covered. That is why they shifted over: to trap you there.'},
+   {l:'Into the #8', k:'pass', to:'cm', by:'m1', ok:0, q:40, res:'Intercepted', rt:'Their midfielder stepped in front.',
+    note:'Your #8 was on the crowded side with a man tight on him.'}]},
+ {id:'cb5', name:'Protect the lead', q:'88th minute, they press. What is the safe ball?', T:3.6,
+  text:'1-0 up, 88th minute. Your keeper rolls it out to you. They are throwing bodies forward to press.',
+  you:{a:[10,16], b:[13,19]}, from:'ugk',
+  pl:[['ugk','ugk','GK',[4,2],[5,3]],['lcb','us','LCB',[12,-12],[14,-16]],['rb','us','RB',[26,30],[30,31]],['dm','us','6',[24,4],[24,6]],
+      ['cm','us','8',[38,4],[40,2]],['st','us','9',[50,10],[52,16]],['rw','us','RW',[44,26],[48,26]],
+      ['s1','them','',[22,14],[17,17]],['s2','them','',[22,-4],[20,-6]],['w','them','',[30,26],[28,28]],['m1','them','',[28,6],[27,7]],
+      ['m2','them','',[36,10],[38,8]],['d1','them','',[56,4],[58,6]],['d2','them','',[56,-4],[56,-4]],['gk','gk','',[100,0],[100,0]]],
+  opts:[
+   {l:'Clip it into the channel for the #9', k:'long', to:'st', end:[60,22], by:'d1', ok:1, q:88, res:'Into the channel', rt:'Your #9 holds it up near their corner flag.',
+    note:'Late on with a lead, the job is to get the ball away from your goal and into their corner. Your #9 was already running into the channel.'},
+   {l:'Out to the {RB}', k:'pass', to:'rb', by:'w', ok:0, q:30, res:'Intercepted', rt:'Their winger was waiting for that pass.',
+    note:'Their winger sat on your full-back, inviting that pass. Losing it there could cost the lead.'},
+   {l:'Into the #6', k:'pass', to:'dm', by:'s1', ok:0, q:25, res:'Pounced on', rt:'Their striker read it.',
+    note:'A short pass past a pressing striker near your own box is the riskiest ball on the pitch.'},
+   {l:'Back to the keeper', k:'pass', to:'ugk', ok:1, q:50, res:'Back to the keeper', rt:'Safe, but the press goes again.',
+    note:'Safe for now, but their press gets a second go at your keeper.'}]},
+
+ // ===== DEFENSIVE MIDFIELD extras =====
+ {id:'dm4', name:'Win it and release', q:'You have won it. Who goes?', T:3.4, dribble:1,
+  text:'0-0, 60th minute. You read their pass and step in to win it on halfway. Your forwards turn and sprint.',
+  you:{a:[46,4], b:[50,2]},
+  pl:[['ten','us','10',[56,-8],[64,-8]],['rw','us','RW',[56,22],[70,24]],['st','us','9',[64,4],[74,2]],['lw','us','LW',[58,-26],[68,-26]],
+      ['rcb','us','RCB',[34,10],[36,10]],
+      ['om','them','',[52,8],[49,8]],['om2','them','',[54,-6],[57,-4]],['ofb','them','',[68,20],[72,12]],['ocb1','them','',[74,6],[76,3]],
+      ['ocb2','them','',[74,-6],[78,-5]],['ofl','them','',[70,-20],[74,-20]],['gk','gk','',[101,0],[101,0]]],
+  opts:[
+   {l:'Into the #10', k:'pass', to:'ten', by:'om2', ok:0, q:35, res:'Intercepted', rt:'Their #8 was in the lane.',
+    note:'Their midfielder recovered straight into the lane to your #10.'},
+   {l:'Slip the RW in behind', k:'pass', to:'rw', end:[78,25], ok:1, q:92, res:'In behind', rt:'Your winger is away with only the keeper to beat.',
+    note:'Their full-back was narrow, so the space behind him was empty. Your winger was already sprinting into it.'},
+   {l:'Through ball to the #9', k:'pass', to:'st', by:'ocb1', ok:0, q:40, res:'Cut out', rt:'Their centre-back gets there first.',
+    note:'Your #9 was between two centre-backs. The space was elsewhere.'},
+   {l:'Back to the RCB', k:'pass', to:'rcb', ok:1, q:45, res:'Possession kept', rt:'Safe, but the counter is gone.',
+    note:'Winning the ball is the moment to go forward. Going back lets them reset.'}]},
+ {id:'dm5', name:'Back to goal', q:'Lay it off, spin, or recycle?', T:3.6,
+  text:'0-0, 30th minute. You drop to receive from your right centre-back with your back to goal. Their #10 is following you.',
+  you:{a:[40,2], b:[36,4]}, from:'rcb',
+  pl:[['rcb','us','RCB',[24,12],[26,14]],['lcb','us','LCB',[24,-12],[26,-14]],['cm','us','8',[46,12],[42,10]],['ten','us','10',[56,-6],[58,-8]],
+      ['rb','us','RB',[40,28],[44,30]],['lb','us','LB',[40,-28],[44,-30]],['st','us','9',[70,0],[70,0]],
+      ['o10','them','',[46,4],[39.5,1.5]],['f1','them','',[36,12],[32,18]],['f2','them','',[38,-8],[34,-8]],['m1','them','',[52,10],[50,12]],
+      ['m2','them','',[52,-4],[52,-4]],['d1','them','',[70,6],[70,6]],['d2','them','',[70,-6],[70,-6]],['gk','gk','',[101,0],[101,0]]],
+  opts:[
+   {l:'Lay it off to the #8', k:'pass', to:'cm', ok:1, q:90, res:'Set', rt:'Your #8 plays forward facing the pitch.',
+    note:'With a man tight on your back, the quickest way forward is a first-time lay-off to a teammate who is facing play.'},
+   {l:'Turn away from him', k:'carry', end:[44,10], by:'o10', ok:0, q:15, res:'Tackled', rt:'He was right on your back.',
+    note:'Turning blind into a tight marker is the riskiest option on the pitch.'},
+   {l:'Back to the RCB', k:'pass', to:'rcb', ok:1, q:50, res:'Possession kept', rt:'Safe, but you are back where you started.',
+    note:'Safe, but the lay-off was on and would have moved the ball forward.'},
+   {l:'First time out to the RB', k:'pass', to:'rb', ok:1, q:65, res:'Out wide', rt:'It gets out, but their winger can close him.',
+    note:'It gets out, but it takes a while, and their winger can close your full-back. The lay-off was quicker.'}]},
+
+ // ===== ATTACKING MIDFIELD extras =====
+ {id:'am3', name:'Between the lines', q:'Their line is high. Beat it.', T:3.8,
+  text:'0-0, 40th minute. Your #6 finds you in the pocket in the left half-space. Their back four is holding a high line.',
+  you:{a:[64,-6], b:[68,-10]}, from:'dm',
+  pl:[['dm','us','6',[52,0],[54,0]],['lw','us','LW',[74,-28],[80,-26]],['st','us','9',[80,0],[82,2]],['rw','us','RW',[76,26],[80,24]],
+      ['cm','us','8',[60,10],[64,12]],
+      ['om1','them','',[62,-2],[64,-5]],['ofb','them','',[80,-20],[79,-16]],['ocb1','them','',[80,-6],[81,-1]],['ocb2','them','',[80,6],[80,6]],
+      ['ofr','them','',[80,20],[79,21]],['om2','them','',[62,10],[64,9]],['gk','gk','',[100,0],[100,0]]],
+  opts:[
+   {l:'Lofted ball in behind for the LW', k:'chip', to:'lw', end:[92,-26], ok:1, q:90, res:'In behind', rt:'Your winger is through on the keeper.',
+    note:'Their full-back had pushed up and narrow, leaving space behind him. A lofted ball into it beats the high line.'},
+   {l:'Into the #9', k:'pass', to:'st', by:'ocb1', ok:0, q:40, res:'Intercepted', rt:'Their centre-back stepped in.',
+    note:'Your #9 had a centre-back tight on him.'},
+   {l:'Shoot from distance', k:'shot', by:'gk', ok:0, q:20, res:'Saved', rt:'Easy for the keeper from 35 metres.',
+    note:'Too far out. Shots from 35 metres go in about one time in fifty.'},
+   {l:'Switch to the RW', k:'long', to:'rw', by:'ofr', ok:0, q:45, res:'Cut out', rt:'Their full-back was on him.',
+    note:'The far side was covered, and the switch slows the attack.'}]},
+ {id:'am4', name:'Arriving for the cut-back', q:'Hit it first time, or find a teammate?', T:3.6,
+  text:'1-1, 80th minute. Your right winger reaches the byline and pulls it back. You are arriving at the edge of the box.',
+  you:{a:[80,2], b:[88,4]}, from:'rw',
+  pl:[['rw','us','RW',[96,26],[101,20]],['st','us','9',[94,-2],[97,-3]],['lw','us','LW',[90,-18],[96,-13]],['cm','us','8',[76,-6],[82,-6]],
+      ['oc1','them','',[96,2],[99,5]],['oc2','them','',[96,-6],[97.5,-5.5]],['ofb','them','',[94,-16],[96.5,-11]],['odm','them','',[86,8],[91,9]],
+      ['ofl','them','',[96,20],[100,18]],['om','them','',[80,-2],[85,-4]],['gk','gk','',[103,0],[103.2,1]]],
+  opts:[
+   {l:'Shoot first time', k:'shot', end:[105.3,-1.5], by:'gk', ok:1, q:92, res:'Goal!', rt:'Low into the far corner.',
+    note:'Nobody was close enough to block. A first-time shot from 15 metres beats the keeper before he is set.'},
+   {l:'Lay it off to the #8', k:'pass', to:'cm', by:'om', ok:0, q:30, res:'Intercepted', rt:'Their midfielder was tracking your #8.',
+    note:'Their midfielder was right with your #8, and you were in the better position anyway.'},
+   {l:'Chip it to the LW at the back post', k:'chip', to:'lw', by:'ofb', ok:0, q:40, res:'Headed clear', rt:'Their full-back got across.',
+    note:'Their full-back was goal-side of your winger.'},
+   {l:'Square to the #9', k:'pass', to:'st', by:'oc2', ok:0, q:35, res:'Cut out', rt:'Their centre-back was tight on him.',
+    note:'Your #9 had a centre-back right on him. You had the clearer chance.'}]},
+ {id:'am5', name:'Third-man run', q:'Shoot, or slip a winger in?', T:3.6,
+  text:'0-0, 65th minute. Your #9 drops short and lays it back into your path, 28 metres from goal.',
+  you:{a:[70,8], b:[77,4]}, from:'st',
+  pl:[['st','us','9',[84,2],[80,0]],['lw','us','LW',[84,-22],[90,-18]],['rw','us','RW',[84,22],[90,20]],['cm','us','8',[68,-8],[72,-8]],
+      ['oc1','them','',[88,4],[82,-1]],['oc2','them','',[88,-6],[89,-5]],['ofl','them','',[88,-18],[90,-15]],['ofr','them','',[88,18],[90,15]],
+      ['odm','them','',[76,-2],[74,-4]],['gk','gk','',[103,0],[103,0]]],
+  opts:[
+   {l:'Shoot', k:'shot', end:[105.3,1], by:'gk', ok:1, q:90, res:'Goal!', rt:'Driven low past the keeper.',
+    note:'Their centre-back followed your #9 out and nobody closed you down. With time and a clear lane from 25 metres, hit it.'},
+   {l:'Through ball for the RW', k:'pass', to:'rw', end:[97,17], by:'ofr', ok:0, q:40, res:'Cut out', rt:'Their full-back was in the way.',
+    note:'Their full-back had the inside lane covered.'},
+   {l:'Through ball for the LW', k:'pass', to:'lw', end:[97,-15], by:'oc2', ok:0, q:40, res:'Cut out', rt:'Their centre-back read it.',
+    note:'Their centre-back was standing in the channel.'},
+   {l:'Wide to the #8', k:'pass', to:'cm', by:'odm', ok:0, q:35, res:'Intercepted', rt:'Their #6 was in the lane.',
+    note:'Their #6 was sitting right in that lane, and it moves the ball away from goal.'}]}
+];
+const VARS2 = {
+ fb1: [
+  {move:{ow:{b:[26,22]}, om1:{b:[30,14]}},
+   opts:{0:{ok:0, by:'ow', q:30, res:'Intercepted', rt:'Their winger was cutting off the inside pass.', note:'Their winger curved his run to block the pass inside. That shows you the line.'},
+         1:{ok:1, q:90, res:'Press beaten', rt:'Your winger is away down the line.', note:'Their winger shut the inside, which left the line open. One pass took him out of the game.'}}},
+  {move:{ow:{b:[27,28.5]}, om1:{b:[29.5,11]}, o9:{b:[24,-2]}},
+   opts:{0:{ok:0, by:'om1', q:35, res:'Intercepted', rt:'Their midfielder had jumped onto your #6.', note:'Their #8 had pushed up onto your #6, so the inside pass was the trap.'},
+         2:{q:88, res:'Reset', rt:'Your centre-back has time to switch it.', note:'Their winger blocked the line and their #8 was on your #6. Their striker stayed central, so your free centre-back was the way out.'}}}],
+ fb2: [
+  {move:{odm:{b:[86,8.5]}, oc1:{b:[94,-3]}, oc2:{b:[96,-8]}, st:{b:[95,5]}},
+   opts:{0:{ok:0, by:'odm', q:35, res:'Intercepted', rt:'Their #6 was right on your #10.', note:'Their #6 stepped up onto your #10, so that pass was covered.'},
+         1:{ok:1, end:[96,5], q:88, res:'Free header', rt:'Your #9 attacks the cross alone.', note:'Their centre-backs were pulled across to the far side and your #9 was alone at the near post. Hit it early before they recover.'}}},
+  {move:{ofb:{b:[82,21]}, odm:{b:[86,8.5]}},
+   opts:{0:{ok:0, by:'odm', q:35, res:'Intercepted', rt:'Their #6 was right on your #10.', note:'Their #6 stepped up onto your #10, so that pass was covered.'},
+         2:{ok:1, end:[90,31], q:88, res:'Byline reached', rt:'You can pick out a cut-back.', note:'Their full-back tucked inside to cover the #10, so the whole line was open. Run into it.'}}}],
+ fb3: [
+  {move:{om:{b:[38,25]}},
+   opts:{0:{ok:0, by:'om', q:30, res:'Tackled', rt:'Their #8 stepped across to block you.', note:'Their midfielder stepped across into your path, and that left your #6 free inside.'},
+         1:{q:88, res:'Counter on', rt:'Your #6 turns and plays forward.', note:'Their #8 jumped to you, which freed your #6. One pass and the counter is on.'}}},
+  {move:{om:{b:[38,25]}, om2:{b:[34,8]}, ofb:{b:[48,18]}},
+   opts:{0:{ok:0, by:'om', q:30, res:'Tackled', rt:'Their #8 stepped across to block you.', note:'Their midfielder stepped across into your path.'},
+         1:{ok:0, by:'om2', q:35, res:'Intercepted', rt:'Their midfielder was on your #6.', note:'Their #10 had dropped onto your #6.'},
+         2:{ok:1, end:[54,31], q:86, res:'Over the top', rt:'Your winger runs onto it with space.', note:'Their full-back had tucked inside, so your winger was free down the line. Hit it early.'}}}],
+ fb4: [
+  {move:{om1:{b:[62,14]}, ofb:{b:[68,22]}, ow:{b:[53,23]}},
+   opts:{0:{ok:0, by:'om1', q:35, res:'Intercepted', rt:'Their #8 dropped into the pocket.', note:'Their #8 dropped onto your #10, so the diagonal was covered.'},
+         1:{ok:1, end:[68,30.5], q:88, res:'Down the line', rt:'Your winger runs at their back line.', note:'Their #8 dropped onto your #10 and their full-back tucked in to help. That left the touchline open for your winger.'}}},
+  {move:{om1:{b:[62,14]}, om2:{b:[56,-6]}, cm:{b:[58,6]}},
+   opts:{0:{ok:0, by:'om1', q:35, res:'Intercepted', rt:'Their #8 dropped into the pocket.', note:'Their #8 dropped onto your #10, so the diagonal was covered.'},
+         2:{ok:1, q:86, res:'Into feet', rt:'Your #8 turns with time.', note:'Their #6 drifted across to the far side and nobody went with your #8. Inside was open.'}}}],
+ fb5: [
+  {move:{om1:{b:[58,8]}, ofb:{b:[70,18]}, ow:{b:[50,20]}},
+   opts:{0:{ok:0, by:'om1', q:35, res:'Intercepted', rt:'Their #8 was on your #10.', note:'Their #8 dropped onto your #10.'},
+         1:{ok:1, end:[64,31.5], q:88, res:'Wide open', rt:'Your winger is one v one.', note:'Their winger followed you inside and their full-back tucked in. Tucking in pulled them narrow, so the space was outside.'}}},
+  {move:{om1:{b:[58,8]}, ofl:{b:[76,-14]}, lw:{b:[66,-29]}},
+   opts:{0:{ok:0, by:'om1', q:35, res:'Intercepted', rt:'Their #8 was on your #10.', note:'Their #8 dropped onto your #10.'},
+         2:{ok:1, end:[67,-29], q:86, res:'Switch lands', rt:'Your winger has space to attack.', note:'Their whole block slid toward your side. Their far full-back was left deep and narrow, so the switch was on.'}}}],
+ cb4: [
+  {move:{ofl:{b:[56,-28]}, m1:{b:[52,20]}},
+   opts:{0:{ok:0, by:'ofl', q:40, res:'Cut out', rt:'Their winger had dropped onto your full-back.', note:'Their far winger was already on your full-back, so the switch was covered.'},
+         3:{ok:1, q:88, res:'Line broken', rt:'Your #8 turns into space.', note:'Their #8 went wide to help on your full-back and left a gap in the middle. Your #8 was free in it.'}}},
+  {move:{ofl:{b:[56,-28]}, f3:{b:[36,-8]}, f1:{b:[38,10]}, ofb:{b:[64,20]}},
+   opts:{0:{ok:0, by:'ofl', q:40, res:'Cut out', rt:'Their winger had dropped onto your full-back.', note:'Their far winger was already on your full-back, so the switch was covered.'},
+         1:{ok:0, by:'f3', q:35, res:'Intercepted', rt:'Their striker cut out the pass across.', note:'Their striker was already curving toward your partner.'},
+         2:{ok:1, q:86, res:'Press beaten', rt:'Your full-back is away down the line.', note:'Their winger jumped inside onto you and their full-back stayed narrow, so your full-back was free outside.'}}}],
+ cb5: [
+  {move:{s1:{b:[16,12]}, w:{b:[26,22]}, d1:{b:[57,20]}},
+   opts:{0:{ok:0, by:'d1', q:45, res:'Won in the air', rt:'Their centre-back was in the channel first.', note:'Their centre-back had dropped into the channel, so the long ball was a 50-50.'},
+         1:{ok:1, q:86, res:'Press beaten', rt:'Your full-back has the line to himself.', note:'Their winger tucked in to block the middle, which left your full-back free. Find him and the press is beaten.'},
+         2:{by:'s1'}}},
+  {move:{s1:{b:[16,22]}, m1:{b:[32,10]}, s2:{b:[24,-10]}},
+   opts:{0:{q:55, res:'Cleared up the pitch', rt:'Safe, but it is a 50-50 up there.', note:'The long ball was fine, but your #6 was free to start an attack.'},
+         2:{ok:1, q:86, res:'Into feet', rt:'Your #6 turns and the press is broken.', note:'Their striker curved his run to cut the pass wide, and their #8 pushed up too far. Your #6 was free to turn.'}}}],
+ dm4: [
+  {move:{ofb:{b:[72,20]}, om2:{b:[56,-14]}},
+   opts:{0:{ok:1, q:88, res:'Into feet', rt:'Your #10 turns and runs at their back line.', note:'Their #8 drifted wide and the lane into your #10 opened. Play it before he recovers.'},
+         1:{ok:0, by:'ofb', q:40, res:'Cut out', rt:'Their full-back tracked the run.', note:'Their full-back stayed with your winger.'}}},
+  {move:{ofb:{b:[72,20]}, ocb1:{b:[80,10]}, ocb2:{b:[80,-12]}, st:{b:[76,0]}},
+   opts:{1:{ok:0, by:'ofb', q:40, res:'Cut out', rt:'Their full-back tracked the run.', note:'Their full-back stayed with your winger.'},
+         2:{ok:1, end:[82,0], q:86, res:'Through the middle', rt:'Your #9 is clean through.', note:'Both centre-backs went wide to cover the wingers, which opened the middle. Your #9 was through it.'}}}],
+ dm5: [
+  {move:{o10:{b:[38,7]}},
+   opts:{0:{ok:0, by:'o10', q:35, res:'Intercepted', rt:'Their #10 stepped across.', note:'Their #10 was on that shoulder, right in the lane to your #8.'},
+         1:{ok:1, end:[44,-4], q:88, res:'Turned', rt:'You spin away into space and face the pitch.', note:'He was tight on your right shoulder, which showed you the open side. Spin away from the pressure to your left.'},
+         3:{ok:0, by:'o10', q:40, res:'Intercepted', rt:'Their #10 was on that side.', note:'Their #10 was on your right shoulder, so anything played to that side went into him.'}}},
+  {move:{o10:{b:[39,1.5]}, m1:{b:[44,10.5]}, f1:{b:[30,10]}},
+   opts:{0:{ok:0, by:'m1', q:35, res:'Intercepted', rt:'Their #8 was on your #8.', note:'Their #8 had pushed up onto your #8, so the lay-off was covered.'},
+         2:{by:'f1', ok:0, q:35, res:'Intercepted', rt:'Their striker was pressing your centre-back.', note:'Their striker was already pressing your centre-back.'},
+         3:{q:86, res:'Out wide', rt:'Your right-back is free in space.', note:'Their #10 was tight and their #8 was on your #8. The first-time ball out to the free right-back was on.'}}}],
+ am3: [
+  {move:{ofb:{b:[86,-23]}, ocb1:{b:[84,-9]}},
+   opts:{0:{ok:0, by:'ofb', q:40, res:'Mopped up', rt:'Their full-back had dropped.', note:'Their full-back dropped with your winger, so there was no space behind.'},
+         1:{ok:1, end:[84,3], q:88, res:'Into feet', rt:'Your #9 turns and shoots.', note:'Their centre-back drifted wide toward your winger, which left your #9 free to receive and turn.'}}},
+  {move:{ofb:{b:[86,-23]}, ofr:{b:[86,12]}},
+   opts:{0:{ok:0, by:'ofb', q:40, res:'Mopped up', rt:'Their full-back had dropped.', note:'Their full-back dropped with your winger, so there was no space behind.'},
+         3:{ok:1, end:[82,25], q:86, res:'Switch lands', rt:'Your winger is one v one.', note:'Everything on the left was covered and their far full-back had tucked in. The switch found your winger alone.'}}}],
+ am4: [
+  {move:{odm:{b:[91.5,6]}, om:{b:[82,2]}},
+   opts:{0:{ok:0, by:'odm', q:35, res:'Blocked', rt:'Their #6 threw himself in front.', note:'Their #6 got goal-side of you, so the shot was always going to hit him.'},
+         1:{ok:1, q:86, res:'Shot on', rt:'Your #8 has a clear look at goal.', note:'Their #6 came to block you, which left your #8 unmarked behind him.'}}},
+  {move:{odm:{b:[91.5,6]}, ofb:{b:[97,-4]}},
+   opts:{0:{ok:0, by:'odm', q:35, res:'Blocked', rt:'Their #6 threw himself in front.', note:'Their #6 got goal-side of you, so the shot was always going to hit him.'},
+         2:{ok:1, q:86, res:'Back-post header', rt:'Your winger heads it in.', note:'Their #6 blocked the shot, their midfielder tracked your #8, and their full-back got sucked into the middle. The back post was free.'}}}],
+ am5: [
+  {move:{oc2:{b:[86,1.5]}, st:{b:[80,6]}, oc1:{b:[81,6.5]}},
+   opts:{0:{ok:0, by:'oc2', q:35, res:'Blocked', rt:'Their centre-back stepped across.', note:'Their other centre-back stepped across into the shooting lane.'},
+         2:{ok:1, q:88, res:'In behind', rt:'Your winger is through on goal.', note:'Their centre-back stepped across to block your shot, which opened the channel behind him for your left winger.'}}},
+  {move:{oc2:{b:[86,1.5]}, ofr:{b:[94,22]}, ofl:{b:[90,-11]}},
+   opts:{0:{ok:0, by:'oc2', q:35, res:'Blocked', rt:'Their centre-back stepped across.', note:'Their other centre-back stepped across into the shooting lane.'},
+         1:{ok:1, end:[97,14], q:86, res:'Through', rt:'Your winger runs onto it in the box.', note:'Their full-back stayed wide with your winger, leaving the channel inside him open. The run was already on.'},
+         2:{by:'ofl', note:'Their left side had tucked in and closed the channel.'}}}]
+};
+
+// ---------- positions: 5 scenarios each, 3 versions per scenario; full-backs and centre-backs come in left and right ----------
+const POS = [
+ {id:'lb',  name:'Left-back',          short:'LB',  grp:'Full-back',   flip:1, list:['fb1','fb2','fb3','fb4','fb5'], dot:[22,-28]},
+ {id:'rb',  name:'Right-back',         short:'RB',  grp:'Full-back',   flip:0, list:['fb1','fb2','fb3','fb4','fb5'], dot:[22,28]},
+ {id:'lcb', name:'Left centre-back',   short:'LCB', grp:'Centre-back', flip:1, list:['gk','lb','lg','cb4','cb5'],    dot:[13,-10]},
+ {id:'rcb', name:'Right centre-back',  short:'RCB', grp:'Centre-back', flip:0, list:['gk','lb','lg','cb4','cb5'],    dot:[13,10]},
+ {id:'cdm', name:'Defensive midfield', short:'CDM', grp:'Midfield',    flip:0, list:['ck','cm','sw','dm4','dm5'],    dot:[34,0]},
+ {id:'cam', name:'Attacking midfield', short:'CAM', grp:'Midfield',    flip:0, list:['ten','ca','am3','am4','am5'],  dot:[64,0]}
+];
+const POSBY = Object.fromEntries(POS.map(p => [p.id, p]));
+const ALLSC = SC.concat(SC2), SCBY = {};
+for (const s of ALLSC) { s.vars = VARS[s.id] || VARS2[s.id] || []; SCBY[s.id] = s; }
+// Direction words in flippable scenarios are written as tokens: {r} right, {l} left, {RB} etc.
+const TOKB = {r:'right', l:'left', R:'Right', L:'Left', RB:'RB', LB:'LB', RW:'RW', LW:'LW', RCB:'RCB', LCB:'LCB'};
+const TOKF = {r:'left', l:'right', R:'Left', L:'Right', RB:'LB', LB:'RB', RW:'LW', LW:'RW', RCB:'LCB', LCB:'RCB'};
+const LABF = {RB:'LB', LB:'RB', RW:'LW', LW:'RW', RCB:'LCB', LCB:'RCB'};
+const tok = (s, f) => String(s).replace(/\{(\w+)\}/g, (m, k) => (f ? TOKF : TOKB)[k] ?? m);
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const clamp0 = (v, a, b) => Math.max(a, Math.min(b, v));
+function proj(q, A, E, u0, u1) {
+  const dx = E[0] - A[0], dz = E[1] - A[1], L = dx * dx + dz * dz || 1;
+  const u = clamp0(((q[0] - A[0]) * dx + (q[1] - A[1]) * dz) / L, u0, u1);
+  return [+(A[0] + dx * u).toFixed(2), +(A[1] + dz * u).toFixed(2)];
+}
+// Builds one playable version. Fills in pass end points and interception points from the board, then mirrors for the left side.
+function build(base, vi, flip, noShuffle) {
+  const s = JSON.parse(JSON.stringify(base, (k, val) => k === 'vars' ? undefined : val)), v = vi ? base.vars[vi - 1] : {};
+  if (v.text) s.text = v.text;
+  if (v.move) s.pl.forEach(p => { const m = v.move[p[0]]; if (m) { if (m.a) p[3] = m.a; if (m.b) p[4] = m.b; } });
+  if (v.opts) for (const k in v.opts) Object.assign(s.opts[k], v.opts[k]);
+  const pb = id => { const p = s.pl.find(x => x[0] === id); return p ? p[4] : null; }, team = id => { const p = s.pl.find(x => x[0] === id); return p ? p[1] : ''; };
+  const F = [s.you.b[0] + .6, s.you.b[1]];
+  for (const o of s.opts) {
+    if (o.to && !o.end) { const t = pb(o.to); o.end = [Math.min(t[0] + 1, 104), t[1]]; }
+    if (o.k === 'shot' && !o.end) o.end = [105.3, clamp0(s.you.b[1] * .12, -2.6, 2.6)];
+    if (!o.ok && !o.cut && o.by) {
+      const q = pb(o.by), E = o.end || (o.to ? pb(o.to) : F);
+      if (o.k === 'shot' && team(o.by) === 'gk') o.cut = [103.6, clamp0(o.end[1], -3, 3)];
+      else if (o.k === 'long' || o.k === 'chip') o.cut = proj(q, F, E, .7, .97);
+      else if (o.k === 'carry') o.cut = proj(q, F, E, .2, 1);
+      else o.cut = proj(q, F, E, .15, .95);
+    }
+    if (!o.ok && !o.cut) o.cut = o.end;
+  }
+  s.flip = !!flip; s.vi = vi;
+  const mz = p => p && [p[0], -p[1]];
+  if (flip) {
+    s.you = {a: mz(s.you.a), b: mz(s.you.b)};
+    s.pl.forEach(p => { p[3] = mz(p[3]); p[4] = mz(p[4]); if (LABF[p[2]]) p[2] = LABF[p[2]]; });
+    s.opts.forEach(o => { if (o.end) o.end = mz(o.end); if (o.cut) o.cut = mz(o.cut); });
+  }
+  for (const k of ['name', 'q', 'text']) s[k] = tok(s[k], flip);
+  s.opts.forEach(o => { for (const k of ['l', 'res', 'rt', 'note']) o[k] = tok(o[k], flip); });
+  if (!noShuffle) shuffle(s.opts);
+  return s;
+}
+// DATA END
 const BEST = (() => { try { return JSON.parse(localStorage.getItem('piq-best') || '{}'); } catch (e) { return {}; } })();
 const saveBest = () => { try { localStorage.setItem('piq-best', JSON.stringify(BEST)); } catch (e) {} };
 
@@ -715,20 +1164,16 @@ let off = [0, 0], keys = {}, yaw = 0, pitch = -.08, yawT = null, dragging = fals
 const rings = [];
 
 const lastV = {};
-function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function build(base, vi) {
-  const s = JSON.parse(JSON.stringify(base, (k, val) => k === 'vars' ? undefined : val)), v = vi ? base.vars[vi - 1] : {};
-  if (v.text) s.text = v.text;
-  if (v.move) s.pl.forEach(p => { const m = v.move[p[0]]; if (m) { if (m.a) p[3] = m.a; if (m.b) p[4] = m.b; } });
-  if (v.opts) for (const k in v.opts) Object.assign(s.opts[k], v.opts[k]);
-  s.vi = vi; shuffle(s.opts); return s;
-}
+let curPos = 'cdm';
+const posObj = () => POSBY[curPos];
+const posList = () => posObj().list;
+const bestKey = (id, d) => curPos + ':' + id + (d || diff);
 function load(i, keep) {
-  const base = SC[i], n = 1 + base.vars.length;
-  let vi = keep && sc && si === i ? sc.vi : Math.floor(Math.random() * n);
-  if (!keep && n > 1 && vi === lastV[base.id]) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;
-  lastV[base.id] = vi;
-  si = i; sc = build(base, vi);
+  const P0 = posObj(), base = SCBY[P0.list[i]], n = 1 + base.vars.length, lk = curPos + base.id;
+  let vi = keep && sc && !sc.custom && si === i && sc.pid === curPos ? sc.vi : Math.floor(Math.random() * n);
+  if (!keep && n > 1 && vi === lastV[lk]) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;
+  lastV[lk] = vi;
+  si = i; sc = build(base, vi, P0.flip); sc.pid = curPos; sc.pos = P0.name;
   for (const id in P) scene.remove(P[id].g);
   P = {};
   sc.pl.forEach(([id, team, lab, a, b], k) => { P[id] = Object.assign(makePlayer(team, k), {id, team, lab, a, b}); });
@@ -776,26 +1221,89 @@ function ballPos() {
 
 // ---------- UI ----------
 const unlock = () => { try { if (document.pointerLockElement) document.exitPointerLock(); } catch (e) {} };
-const show = id => { if (id) unlock(); for (const s of ['menu', 'brief', 'review']) $('#' + s).classList.toggle('on', s === id); };
+const show = id => { if (id) unlock(); for (const s of ['menu', 'poss', 'brief', 'review', 'build', 'pause']) $('#' + s).classList.toggle('on', s === id); };
+// small top-down pitch (our goal at the bottom) with the position highlighted
+function posPitch(p) {
+  const X = z => (z + 34).toFixed(1), Y = x => (105 - x).toFixed(1), L = 'rgba(244,246,239,.55)';
+  let s = `<svg viewBox="-2 -2 72 109" aria-hidden="true"><rect x="0" y="0" width="68" height="105" rx="2" fill="#1f5e2f" stroke="${L}"/><line x1="0" y1="52.5" x2="68" y2="52.5" stroke="${L}"/><circle cx="34" cy="52.5" r="9.15" fill="none" stroke="${L}"/>`;
+  s += `<rect x="13.84" y="88.5" width="40.32" height="16.5" fill="none" stroke="${L}"/><rect x="13.84" y="0" width="40.32" height="16.5" fill="none" stroke="${L}"/>`;
+  for (const o of POS) if (o.id !== p.id) s += `<circle cx="${X(o.dot[1])}" cy="${Y(o.dot[0])}" r="3.4" fill="rgba(54,177,240,.45)"/>`;
+  s += `<circle cx="${X(p.dot[1])}" cy="${Y(p.dot[0])}" r="6.5" fill="#ffd23f" stroke="#08120d" stroke-width="1.5"/>`;
+  return s + '</svg>';
+}
+function renderDiff() { $('#diff').innerHTML = Object.entries(DIFF).map(([k, d]) => `<button aria-pressed="${k === diff}" data-d="${k}">${d.label}<small>${d.lim} s clock</small></button>`).join(''); }
 function renderMenu() {
-  $('#diff').innerHTML = Object.entries(DIFF).map(([k, d]) => `<button aria-pressed="${k === diff}" data-d="${k}">${d.label}<small>${d.lim} s clock</small></button>`).join('');
-  $('#list').innerHTML = SC.map((s, i) => `<button class="sc" data-i="${i}"><span class="pos">${esc(s.pos)}</span><span class="nm">${esc(s.name)}</span><span class="q">${esc(s.q)}</span><span class="best"><b>${BEST[s.id + diff] ?? '–'}</b>best</span></button>`).join('');
+  renderDiff();
+  $('#posgrid').innerHTML = POS.map(p => {
+    const done = p.list.filter(id => BEST[p.id + ':' + id + diff] != null).length;
+    return `<button class="pcard" data-p="${p.id}" aria-label="${esc(p.name)}: 5 scenarios">${posPitch(p)}<span class="pg">${esc(p.grp)}</span><span class="pn">${esc(p.name)}</span><span class="pq">5 scenarios · ${done}/5 played</span></button>`;
+  }).join('');
+}
+function renderPos() {
+  const p = posObj();
+  $('#psGrp').textContent = p.grp + ' · ' + DIFF[diff].label;
+  $('#psName').textContent = p.name;
+  $('#psPitch').innerHTML = posPitch(p);
+  $('#list').innerHTML = p.list.map((id, i) => { const s = build(SCBY[id], 0, p.flip, 1);
+    return `<button class="sc" data-i="${i}"><span class="pos">Scenario ${i + 1} · 3 versions</span><span class="nm">${esc(s.name)}</span><span class="q">${esc(s.q)}</span><span class="best"><b>${BEST[bestKey(id)] ?? '–'}</b>best</span></button>`; }).join('');
 }
 $('#diff').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { diff = b.dataset.d; renderMenu(); } });
+$('#posgrid').addEventListener('click', e => { const b = e.target.closest('.pcard'); if (b) openPos(b.dataset.p); });
 $('#list').addEventListener('click', e => { const b = e.target.closest('.sc'); if (b) openBrief(+b.dataset.i); });
-function toMenu() { phase = 'menu'; load(si, true); setHud(); renderMenu(); show('menu'); }
-function openBrief(i) {
-  load(i); phase = 'brief'; setHud();
-  $('#bPos').textContent = sc.pos + ' · ' + DIFF[diff].label + ' · Version ' + 'ABC'[sc.vi]; $('#bName').textContent = sc.name; $('#bText').textContent = sc.text;
+let paused = false, pauseAt = 0;
+function resetScene() {
+  paused = false; spClear(); SQ.drill = false; SQ.playing = false; SQ.prev = false; cur = null; bannerAt = 0;
+  $('#banner').style.display = 'none'; $('#hint').style.display = 'none'; $('#hint').style.bottom = '';
+  if (sc && sc.custom) { dClearP(); sc = null; }
+}
+function toMenu() { resetScene(); phase = 'menu'; load(Math.min(si, 4), true); resize(); setHud(); renderMenu(); show('menu'); }
+function openPos(id) {
+  resetScene(); if (id && id !== curPos) { curPos = id; si = 0; }
+  phase = 'menu'; load(Math.min(si, 4), true); resize(); setHud(); renderPos(); show('poss');
+}
+function openBrief(i, keep) {
+  resetScene(); load(i, keep); phase = 'brief'; setHud();
+  $('#bPos').textContent = sc.pos + ' · Scenario ' + (i + 1) + ' of 5 · ' + DIFF[diff].label + ' · Version ' + 'ABC'[sc.vi]; $('#bName').textContent = sc.name; $('#bText').textContent = sc.text;
   renderStad(); aimAtBall(true); show('brief');
 }
-$('#back1').onclick = toMenu;
+$('#back1').onclick = () => openPos();
+$('#home1').onclick = toMenu;
+$('#psBack').onclick = toMenu;
+// ---------- pause ----------
+function pauseGame() {
+  if (paused || !['play', 'decide', 'outcome', 'seq'].includes(phase)) return;
+  paused = true; pauseAt = performance.now(); unlock(); keys = {}; dragging = false;
+  const custom = phase === 'seq' || (sc && sc.custom);
+  $('#paSub').textContent = custom ? (B && B.name ? B.name : 'Your scenario') : sc.pos + ' · ' + sc.name + ' · Version ' + 'ABC'[sc.vi];
+  $('#paPos').textContent = custom ? 'Edit board' : 'Back to ' + posObj().name + ' scenarios';
+  show('pause');
+}
+function resumeGame() {
+  if (!paused) return;
+  const d = performance.now() - pauseAt;
+  if (phase === 'decide') decT0 += d;
+  if (bannerAt) bannerAt += d;
+  paused = false; last = performance.now(); show(null);
+}
+function restartGame() {
+  if (phase === 'seq' && !SQ.drill) { paused = false; show(null); SQ.t = 0; SQ.playing = bN() > 1; scans = 0; $('#scanN').textContent = 0; sqPlayBtn(); return; }
+  if (sc && sc.custom || SQ.drill) { paused = false; startDrill(); return; }
+  openBrief(si, true);
+}
+$('#pauseBtn').onclick = pauseGame;
+$('#paResume').onclick = resumeGame;
+$('#paRestart').onclick = restartGame;
+$('#paPos').onclick = () => { const custom = phase === 'seq' || (sc && sc.custom); if (custom) { resetScene(); bt = Math.min(bN() - 1, Math.round(SQ.t)); resize(); openBuild(); } else openPos(); };
+$('#paHome').onclick = toMenu;
+addEventListener('keydown', e => {
+  if (e.code === 'KeyP' || (e.code === 'Escape' && !document.pointerLockElement)) { if (paused) resumeGame(); else pauseGame(); }
+});
 const FINE = matchMedia('(pointer: fine)').matches;
 $('#hint').textContent = FINE ? 'Click to look with the mouse. WASD to move, Shift to sprint, Esc frees the cursor.' : 'Drag to look around. Scan before the ball arrives.';
 $('#ctl').textContent = FINE ? 'Click the pitch, then move the mouse to look around and WASD to move (Shift to sprint). Check what is around you before the freeze.' : 'Drag to look away from the ball and check what is around you before the freeze.';
 $('#kick').onclick = () => { show(null); phase = 'play'; simT = 0; setHud(); if (!FINE) $('#hint').textContent = motionOn ? 'Turn your phone to look around. Scan before the ball arrives.' : 'Drag to look around. Scan before the ball arrives.'; $('#hint').style.display = 'block'; setTimeout(() => { $('#hint').style.display = 'none'; }, 5000); };
 function setHud() {
-  const inGame = ['play', 'decide', 'outcome'].includes(phase);
+  const inGame = ['play', 'decide', 'outcome', 'seq'].includes(phase);
   $('#hud').style.display = inGame ? 'flex' : 'none';
   $('#scen').textContent = sc ? sc.name : '';
   $('#scanN').textContent = scans;
@@ -804,6 +1312,7 @@ function setHud() {
   $('#opts').style.display = phase === 'decide' ? 'grid' : 'none';
   $('#markers').style.display = phase === 'decide' ? 'block' : 'none';
   rings.forEach(r => r.visible = phase === 'decide');
+  seqHud();
 }
 function aimAtBall(snap) { const y = youPos(), b = ballPos(), a = Math.atan2(b[2] - y[1], b[0] - y[0]); if (snap) { yaw = a; yawT = null; } else yawT = a; }
 function enterDecide() {
@@ -817,8 +1326,8 @@ function enterDecide() {
   sc.opts.forEach((o, n) => { const t = optPoint(o); rings[n].position.set(t[0], .03, t[1]); rings[n].material.color.set(0xffd23f); });
   try { navigator.vibrate && navigator.vibrate(30); } catch (e) {}
 }
-const optPoint = o => o.to ? posAt(P[o.to], sc.T) : (o.k === 'shot' ? [104, 0] : o.end);
-function pick(n) { if (phase === 'decide') choose(sc.opts[n - 1], (performance.now() - decT0) / 1000); }
+const optPoint = o => o.to ? posAt(P[o.to], sc.T) : (o.k === 'shot' ? [o.gx != null ? o.gx - Math.sign(o.gx - 52.5) : 104, 0] : o.end);
+function pick(n) { if (phase === 'decide' && !paused) choose(sc.opts[n - 1], (performance.now() - decT0) / 1000); }
 $('#markers').addEventListener('click', e => { const b = e.target.closest('.mk'); if (b) pick(+b.dataset.n); });
 $('#opts').addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.n); });
 function start(o) {
@@ -835,7 +1344,7 @@ function choose(o, t) {
 }
 function finish() {
   if (!replay) {
-    const k = sc.id + diff, prev = BEST[k];
+    const k = sc.custom ? 'custom' + diff : bestKey(sc.id), prev = BEST[k];
     rec.isBest = prev == null || rec.score > prev;
     if (rec.isBest) { BEST[k] = rec.score; saveBest(); }
   }
@@ -853,7 +1362,8 @@ function fillReview() {
   $('#rScan').textContent = r.scans === 0 ? 'No scans before the freeze. Look away from the ball once or twice before you get it.' :
     r.scans === 1 ? 'One scan. Top midfielders check over their shoulder several times before receiving.' : r.scans + ' scans before the freeze. Good habit.';
   $('#rMap').innerHTML = miniMap();
-  $('#next').textContent = si < SC.length - 1 ? 'Next scenario' : 'Back to the start';
+  $('#next').textContent = sc.custom ? 'Edit board' : si < posList().length - 1 ? 'Next scenario (' + (si + 2) + ' of 5)' : 'Back to ' + posObj().short + ' scenarios';
+  $('#toPos').style.display = sc.custom ? 'none' : '';
 }
 function miniMap() {
   const k = 3.2, m = 10, X = x => (m + x * k).toFixed(1), Y = z => (m + (z + 34) * k).toFixed(1), L = 'rgba(255,255,255,.7)', W = 105 * k + 2 * m, H = 68 * k + 2 * m;
@@ -872,9 +1382,10 @@ function miniMap() {
   return s + '</svg>';
 }
 $('#watch').onclick = () => { show(null); phase = 'outcome'; replay = true; setHud(); start(sc.best); $('#scen').textContent = 'Best option'; };
-$('#retry').onclick = () => openBrief(si);
-$('#next').onclick = () => { si < SC.length - 1 ? openBrief(si + 1) : toMenu(); };
+$('#retry').onclick = () => sc && sc.custom ? startDrill() : openBrief(si);
+$('#next').onclick = () => { if (sc && sc.custom) return editFromDrill(); si < posList().length - 1 ? openBrief(si + 1) : openPos(); };
 $('#toMenu').onclick = toMenu;
+$('#toPos').onclick = () => openPos();
 
 // ---------- motion look (phone) ----------
 const COARSE = matchMedia('(pointer: coarse)').matches;
@@ -887,7 +1398,7 @@ function onOri(e) {
   eu.set(e.beta * d, e.alpha * d, -e.gamma * d, 'YXZ'); qd.setFromEuler(eu); qd.multiply(qx); qd.multiply(qs.setFromAxisAngle(zee, -so));
   fv.set(0, 0, -1).applyQuaternion(qd);
   const h = Math.atan2(fv.x, -fv.z), p = Math.asin(clamp(fv.y, -1, 1));
-  if (motionOn && lastH !== null && phase !== 'menu' && phase !== 'review' && Math.abs(p) < 1.35) {
+  if (motionOn && lastH !== null && !paused && phase !== 'menu' && phase !== 'review' && Math.abs(p) < 1.35) {
     yaw += angDiff(h, lastH); pitch = clamp(pitch + (p - lastP), -.6, .35);
   }
   lastH = h; lastP = p;
@@ -916,7 +1427,7 @@ $('#motion').onclick = toggleMotion;
 let px = 0, py = 0;
 const locked = () => document.pointerLockElement === cv;
 function tryLock() { try { const r = cv.requestPointerLock(); if (r && r.catch) r.catch(() => {}); } catch (e) {} }
-cv.addEventListener('pointerdown', e => { if (phase === 'menu') return;
+cv.addEventListener('pointerdown', e => { if (phase === 'menu' || paused) return;
   if (e.pointerType === 'mouse' && (phase === 'play' || phase === 'outcome') && !locked()) tryLock();
   dragging = true; px = e.clientX; py = e.clientY; yawT = null; try { cv.setPointerCapture(e.pointerId); } catch (err) {} });
 cv.addEventListener('pointermove', e => {
@@ -939,6 +1450,7 @@ addEventListener('keydown', e => {
 function resize() {
   const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h;
   cam.fov = clamp(2 * Math.atan(Math.tan(50 * Math.PI / 180) / cam.aspect) * 180 / Math.PI, 52, 88); cam.updateProjectionMatrix();
+  if (phase === 'seq') { cam.fov = SQ.fov; cam.updateProjectionMatrix(); }
 }
 addEventListener('resize', resize); resize();
 
@@ -950,6 +1462,8 @@ function frame(now) {
 }
 function step(now) {
   const dt = Math.min((now - last) / 1000, .05); last = now;
+  if (paused) { R.render(scene, cam); return; }
+  if (phase === 'seq' || phase === 'build') { seqStep(now, dt); R.render(scene, cam); return; }
   const d = DIFF[diff];
   if (phase === 'play') {
     simT += dt * (simT > sc.T - d.slow ? d.sf : 1);
@@ -1017,6 +1531,384 @@ function step(now) {
   if (scoreboard) drawScreen(screenText());
   R.render(scene, cam);
 }
+// ---------- build your own: coach's board → 3D replay from any player ----------
+const FORM = {
+ '4-4-2': [[5,34,1],[20,58,2],[18,42,5],[18,26,4],[20,10,3],[36,58,7],[34,42,8],[34,26,6],[36,10,11],[48,42,9],[48,26,10]],
+ '4-3-3': [[5,34,1],[20,58,2],[18,42,5],[18,26,4],[20,10,3],[32,48,8],[30,34,6],[32,20,10],[46,58,7],[48,34,9],[46,10,11]],
+ '4-2-3-1': [[5,34,1],[20,58,2],[18,42,5],[18,26,4],[20,10,3],[30,42,6],[30,26,8],[40,56,7],[42,34,10],[40,12,11],[49,34,9]],
+ '3-5-2': [[5,34,1],[18,50,5],[17,34,4],[18,18,3],[32,62,2],[30,44,8],[28,34,6],[30,24,10],[32,6,11],[47,42,9],[47,26,7]],
+ '3-4-3': [[5,34,1],[18,50,5],[17,34,4],[18,18,3],[32,60,2],[30,42,8],[30,26,6],[32,8,11],[45,56,7],[48,34,9],[45,12,10]],
+ '5-3-2': [[5,34,1],[22,62,2],[18,48,5],[17,34,4],[18,20,6],[22,6,3],[33,50,8],[31,34,6],[33,18,10],[47,42,9],[47,26,11]]};
+const BC = {b: '#36b1f0', r: '#e8463a', bk: '#2bd17e', rk: '#f5d000'};
+const bcol = p => p.gk ? (p.t === 'b' ? BC.bk : BC.rk) : BC[p.t];
+const BVIDEO = (() => { const F = [[0.8,23.9,17.1,39.9,25.8,24.2,40.9,43.6,42.6,58.4,47.3,15.2,49.6,34.4,62.4,64,62.5,10,64.4,28,64.7,47.3,63.3,43.4,56.4,4.9,51.9,30,46.3,52.6,35.9,25.5,31.7,40.5,27.9,5.3,13.7,64.7,11,46,10.6,22.4,3.4,33.9,16.2,49.4],[0.8,23.9,17.1,39.9,25.8,24.2,40.9,43.6,42.6,58.4,47.3,15.2,49.6,34.4,62.4,64,62.5,10.1,64.4,28,64.7,47.3,63.3,43.4,56.3,4.9,51.9,30,46.4,52.6,36,25.5,31.7,40.5,27.9,5.3,13.7,64.7,10.9,46,10.6,22.4,3.3,33.9,18.2,59.6],[0.8,23.9,17.1,39.9,25.8,24.2,34.8,48.3,42.6,58.4,47.3,15.2,49.6,34.4,62.4,64,62.5,10.1,64.3,28,64.7,47.3,63.3,43.4,56.3,4.9,51.9,30,46.3,52.6,35.9,25.5,31.7,40.5,27.9,5.3,16.5,64.1,10.9,46,10.6,22.4,3.3,33.9,23.7,59.8],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,62.4,64,62.5,10.1,64.4,28,64.7,47.3,63.3,43.4,56.3,4.9,51.9,30,46.3,52.6,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,25.3,63.5],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,59.6,60.8,62.5,10.1,64.4,28,64.7,47.3,62.4,54.9,56.3,4.9,51.9,30,46.3,52.6,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,26.2,65.9],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,59.6,60.8,62.5,10.1,64.4,28,64.7,47.3,73.2,57.7,56.3,4.9,51.9,30,46.3,52.6,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,77.2,58.8],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.5,34.4,59.6,60.8,85.4,20.7,87.2,35.3,64.7,47.3,76.1,57.7,79.4,16.7,80.9,35.1,65.9,42.1,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,81.2,56.3],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,59.6,60.8,96.5,31.4,95.7,39.4,64.7,47.3,87.4,53.5,79.4,16.7,80.9,35.1,66,42.1,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,93,50.9],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,59.6,60.8,96.5,31.4,95.7,39.4,64.7,47.3,87.4,53.5,79.4,16.7,80.9,35.1,66,42.1,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,83.8,40.3],[0.8,23.9,17.1,39.9,25.8,24.2,31.9,51.9,42.6,58.4,47.3,15.2,49.6,34.4,59.6,60.8,96.5,31.4,95.7,39.4,64.7,47.3,87.4,53.5,79.4,16.7,80.9,35.1,66,42.1,35.9,25.5,31.7,40.5,27.9,5.3,20.6,64.2,10.9,46,10.6,22.4,3.4,33.9,105.6,36.4]];
+  const ids = [...Array(22)].map((_, i) => (i < 11 ? 'b' : 'r') + (i % 11));
+  return {name: 'Your video move', src: 'video', spf: 1.5, pov: 'r7', drill: {fz: 4, dir: 1, opts: [{k: 'long', to: 'r0', v: 'right', note: 'Everyone was packed on this side. The long ball to #1 skipped the whole midfield and found him free.'}, {k: 'pass', to: 'r8', v: 'ok', note: ''}, {k: 'carry', v: 'wrong', note: ''}]}, players: ids.map(id => ({id, t: id[0], n: +id.slice(1) + 1, gk: id === 'b0'})),
+    frames: F.map(a => { const pos = {}; ids.concat('ball').forEach((id, i) => { pos[id] = [a[2 * i], a[2 * i + 1]]; }); return {pos}; })}; })();
+function bPlace(st, team, key, fr) {
+  const f = FORM[key];
+  st.players.filter(p => p.t === team).slice(0, 11).forEach((p, i) => { const [x, y, n] = f[i]; p.n = n; p.gk = i === 0; fr.pos[p.id] = team === 'b' ? [x, y] : [105 - x, 68 - y]; });
+}
+function bBoard(bf, rf) {
+  const st = {name: 'New board', src: 'blank', spf: 1, pov: 'b9', players: [], frames: [{pos: {ball: [52.5, 34]}}]};
+  for (const t of ['b', 'r']) for (let i = 0; i < 11; i++) st.players.push({id: t + i, t, n: i + 1, gk: i === 0});
+  bPlace(st, 'b', bf, st.frames[0]); bPlace(st, 'r', rf, st.frames[0]); return st;
+}
+function bOverlap() {
+  const st = bBoard('4-3-3', '4-4-2'), P0 = st.frames[0].pos;
+  Object.assign(st, {name: 'Right-side overlap', src: 'overlap', pov: 'b1'});
+  for (let i = 1; i < 11; i++) { P0['b' + i][0] += 22; P0['r' + i][0] += 5; }
+  P0.b0[0] += 7; P0.ball = [55.3, 48];
+  for (const s of [
+    {b5: [58, 50], b8: [72, 56], b1: [56, 62], r4: [84, 56], r8: [76, 60], ball: [72.8, 55.6]},
+    {b1: [74, 64], b8: [73, 55], r4: [81, 56], r8: [75, 62], r3: [90, 44], b9: [76, 36], ball: [73.6, 55.4]},
+    {b1: [86, 64], b8: [80, 54], b9: [86, 38], b10: [82, 22], r4: [84, 61], r3: [94, 40], r2: [94, 30], r8: [80, 60], r6: [82, 40], b5: [66, 50], ball: [86.8, 63.4]},
+    {b9: [95, 38], b8: [88, 50], b10: [90, 24], r3: [97, 36], r2: [96, 30], r0: [102, 36], b1: [88, 62], r6: [88, 42], b6: [72, 40], ball: [95.6, 37.6]}])
+    st.frames.push({pos: Object.assign(JSON.parse(JSON.stringify(st.frames[st.frames.length - 1].pos)), s)});
+  return st;
+}
+const BSCN = {
+  video: {label: 'Your video', sub: '10 frames', make: () => JSON.parse(JSON.stringify(BVIDEO))},
+  overlap: {label: 'Overlap', sub: '5 frames', make: bOverlap},
+  blank: {label: 'Blank', sub: '4-3-3 v 4-4-2', make: () => bBoard('4-3-3', '4-4-2')}};
+const bValid = o => o && Array.isArray(o.players) && Array.isArray(o.frames) && o.frames.length > 0 &&
+  o.frames.every(f => f && f.pos && Array.isArray(f.pos.ball) && o.players.every(p => Array.isArray(f.pos[p.id])));
+let B = null, bt = 0, bsel = null, bdrag = null;
+const bhist = [];
+try { const o = JSON.parse(localStorage.getItem('piq-board')); if (bValid(o)) B = o; } catch (e) {}
+if (!B) B = BSCN.video.make();
+B.spf = B.spf || 1;
+const bSave = () => { try { localStorage.setItem('piq-board', JSON.stringify(B)); } catch (e) {} };
+const bPush = () => { bhist.push(JSON.stringify(B)); if (bhist.length > 60) bhist.shift(); };
+const bN = () => B.frames.length;
+const bOn = () => Math.abs(bt - Math.round(bt)) < 1e-6 ? Math.round(bt) : -1;
+const crm = (a, b, c, d, u) => .5 * (2 * b + (c - a) * u + (2 * a - 5 * b + 4 * c - d) * u * u + (3 * b - a - 3 * c + d) * u * u * u);
+function bPos(id, t) {
+  const F = B.frames, n = F.length; if (n === 1) return F[0].pos[id];
+  const i = Math.min(Math.floor(t), n - 2), u = t - i, g = k => F[clamp(k, 0, n - 1)].pos[id];
+  const a = g(i - 1), b = g(i), c = g(i + 1), d = g(i + 2);
+  if (id === 'ball') return [lerp(b[0], c[0], u), lerp(b[1], c[1], u)];
+  return [crm(a[0], b[0], c[0], d[0], u), crm(a[1], b[1], c[1], d[1], u)];
+}
+function bLoft(t) {
+  const n = bN(); if (n < 2) return 0;
+  const i = Math.min(Math.floor(t), n - 2), u = t - i, a = B.frames[i].pos.ball, b = B.frames[i + 1].pos.ball, d = dist(a, b);
+  return d > 28 ? 4 * Math.min(9, d * .14) * u * (1 - u) : 0;
+}
+function bSet(id, x, y) { let k = bOn(); if (k < 0) { bt = Math.round(bt); k = bt; } B.frames[k].pos[id] = [clamp(x, -3, 108), clamp(y, -3, 71)]; }
+
+// 2D board
+const bcv = $('#bcv'), bx = bcv.getContext('2d');
+function bGeo() { const w = bcv.clientWidth, h = bcv.clientHeight, port = w < h, s = Math.min(w / (port ? 72 : 109), h / (port ? 109 : 72));
+  return {port, s, w, h, ox: (w - (port ? 68 : 105) * s) / 2, oy: (h - (port ? 105 : 68) * s) / 2}; }
+const bPx = (g, x, y) => g.port ? [g.ox + y * g.s, g.oy + (105 - x) * g.s] : [g.ox + x * g.s, g.oy + y * g.s];
+const bM = (g, px, py) => g.port ? [105 - (py - g.oy) / g.s, (px - g.ox) / g.s] : [(px - g.ox) / g.s, (py - g.oy) / g.s];
+function bSize() {
+  const w = bcv.parentElement.clientWidth; if (!w) return;
+  const h = w < 620 ? Math.min(w * 109 / 72, innerHeight * .7) : w * 72 / 109, r = Math.min(devicePixelRatio || 1, 2);
+  bcv.style.height = h + 'px'; bcv.width = Math.round(w * r); bcv.height = Math.round(h * r);
+}
+const arc = (cx, cy, rr, a0, a1, n = 40) => Array.from({length: n + 1}, (_, i) => { const a = a0 + (a1 - a0) * i / n; return [cx + rr * Math.cos(a), cy + rr * Math.sin(a)]; });
+function bLines(L) {
+  L([[0, 0], [105, 0], [105, 68], [0, 68], [0, 0]]); L([[52.5, 0], [52.5, 68]]); L(arc(52.5, 34, 9.15, 0, 7));
+  const a = Math.acos(5.5 / 9.15);
+  for (const sd of [0, 1]) { const X = v => sd ? 105 - v : v;
+    L([[X(0), 13.84], [X(16.5), 13.84], [X(16.5), 54.16], [X(0), 54.16]]);
+    L([[X(0), 24.84], [X(5.5), 24.84], [X(5.5), 43.16], [X(0), 43.16]]);
+    L(sd ? arc(94, 34, 9.15, Math.PI - a, Math.PI + a) : arc(11, 34, 9.15, -a, a));
+    L([[X(0), 30.34], [X(-2), 30.34], [X(-2), 37.66], [X(0), 37.66]]); }
+}
+function bDraw() {
+  const g = bGeo(); if (!g.w) return;
+  const r = bcv.width / g.w, M = (x, y) => bPx(g, x, y);
+  bx.setTransform(r, 0, 0, r, 0, 0); bx.fillStyle = '#1b5a2c'; bx.fillRect(0, 0, g.w, g.h);
+  const path = pts => { bx.beginPath(); pts.forEach((p, i) => { const q = M(p[0], p[1]); i ? bx.lineTo(q[0], q[1]) : bx.moveTo(q[0], q[1]); }); };
+  path([[-3, -3], [108, -3], [108, 71], [-3, 71]]); bx.fillStyle = '#287a3a'; bx.fill();
+  bx.fillStyle = '#2f8a43'; for (let i = 1; i < 14; i += 2) { path([[i * 7.5, 0], [i * 7.5 + 7.5, 0], [i * 7.5 + 7.5, 68], [i * 7.5, 68]]); bx.fill(); }
+  bx.strokeStyle = 'rgba(255,255,255,.9)'; bx.lineWidth = Math.max(1.2, .13 * g.s); bLines(pts => { path(pts); bx.stroke(); });
+  const rr = Math.max(11, 1.55 * g.s), on = bOn(), gk = on > 0 ? on - 1 : (on < 0 ? Math.floor(bt) : -1);
+  if (gk >= 0 && bN() > 1) {
+    const G = B.frames[gk].pos;
+    for (const p of B.players) { const a = M(...G[p.id]), b = M(...bPos(p.id, bt)); if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 2) continue;
+      bx.globalAlpha = .3; bx.fillStyle = bcol(p); bx.beginPath(); bx.arc(a[0], a[1], rr * .85, 0, 7); bx.fill();
+      bx.globalAlpha = .6; bx.strokeStyle = '#fff'; bx.lineWidth = 1.5; bx.setLineDash([4, 4]); bx.beginPath(); bx.moveTo(a[0], a[1]); bx.lineTo(b[0], b[1]); bx.stroke(); bx.setLineDash([]); }
+    bx.globalAlpha = 1;
+  }
+  bx.font = `800 ${Math.round(rr * 1.1)}px "Barlow Condensed",Barlow,sans-serif`; bx.textAlign = 'center'; bx.textBaseline = 'middle';
+  for (const p of B.players) { const [x, y] = M(...bPos(p.id, bt));
+    bx.fillStyle = 'rgba(0,0,0,.35)'; bx.beginPath(); bx.arc(x + 1.5, y + 2.5, rr, 0, 7); bx.fill();
+    bx.fillStyle = bcol(p); bx.beginPath(); bx.arc(x, y, rr, 0, 7); bx.fill(); bx.strokeStyle = '#fff'; bx.lineWidth = 2; bx.stroke();
+    if (p.id === B.pov) { bx.strokeStyle = '#ffd23f'; bx.lineWidth = 3.5; bx.beginPath(); bx.arc(x, y, rr + 4, 0, 7); bx.stroke();
+      bx.fillStyle = '#ffd23f'; bx.font = `800 ${Math.round(rr * .8)}px "Barlow Condensed",Barlow,sans-serif`; bx.fillText('YOU', x, y - rr - 11);
+      bx.font = `800 ${Math.round(rr * 1.1)}px "Barlow Condensed",Barlow,sans-serif`; }
+    if (p.id === bsel) { bx.strokeStyle = '#fff'; bx.lineWidth = 2; bx.setLineDash([4, 3]); bx.beginPath(); bx.arc(x, y, rr + 9, 0, 7); bx.stroke(); bx.setLineDash([]); }
+    bx.fillStyle = p.gk ? '#151a07' : '#fff'; bx.fillText(p.n, x, y + 1); }
+  const [qx, qy] = M(...bPos('ball', bt)), br = Math.max(5, .65 * g.s);
+  bx.fillStyle = '#fff'; bx.strokeStyle = '#111'; bx.lineWidth = 1.5; bx.beginPath(); bx.arc(qx, qy, br, 0, 7); bx.fill(); bx.stroke();
+  bx.fillStyle = '#111'; bx.beginPath(); bx.arc(qx, qy, br * .38, 0, 7); bx.fill();
+  if (bsel === 'ball') { bx.strokeStyle = '#fff'; bx.setLineDash([4, 3]); bx.beginPath(); bx.arc(qx, qy, br + 6, 0, 7); bx.stroke(); bx.setLineDash([]); }
+}
+function bHit(px, py) {
+  const g = bGeo(), rr = Math.max(11, 1.55 * g.s), [qx, qy] = bPx(g, ...bPos('ball', bt));
+  if (Math.hypot(px - qx, py - qy) < Math.max(14, .65 * g.s + 8)) return 'ball';
+  let best = null, bd = rr + 6;
+  for (const p of B.players) { const [x, y] = bPx(g, ...bPos(p.id, bt)), d = Math.hypot(px - x, py - y); if (d < bd) { bd = d; best = p.id; } }
+  return best;
+}
+const bLocal = e => { const r = bcv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+bcv.addEventListener('pointerdown', e => { const h = bHit(...bLocal(e)); bsel = h;
+  if (h) { SQ.prev = false; bPush(); bdrag = h; try { bcv.setPointerCapture(e.pointerId); } catch (er) {} } bUI(); });
+bcv.addEventListener('pointermove', e => { if (bdrag) bSet(bdrag, ...bM(bGeo(), ...bLocal(e))); });
+const bEnd = () => { if (bdrag) { bdrag = null; bSave(); bUI(); } };
+bcv.addEventListener('pointerup', bEnd); bcv.addEventListener('pointercancel', bEnd);
+
+function bUI() {
+  dUI();
+  $('#bscn').innerHTML = Object.entries(BSCN).map(([k, s]) => `<button aria-pressed="${k === B.src}" data-k="${k}">${s.label}<small>${s.sub}</small></button>`).join('');
+  $('#bfr').innerHTML = B.frames.map((_, k) => `<button class="fc" data-k="${k}" aria-pressed="${k === bOn()}" aria-label="Frame ${k + 1}">${k + 1}</button>`).join('');
+  $('#bdel').disabled = bN() < 2; $('#bundo').disabled = !bhist.length; $('#bspf').value = B.spf;
+  $('#bplay').textContent = SQ.prev ? 'Stop preview' : 'Preview';
+  const box = $('#bsel'), p = B.players.find(q => q.id === bsel), me = B.players.find(q => q.id === B.pov);
+  if (bsel === 'ball') box.innerHTML = '<span>Ball selected. Drag it to a player to show a pass.</span>';
+  else if (p) {
+    box.innerHTML = `<span class="dot" style="background:${bcol(p)}"></span><b>${p.t === 'b' ? 'Us' : 'Them'} #${p.n}</b>` +
+      `<input class="bin" type="number" id="bnum" min="1" max="99" value="${p.n}" aria-label="Shirt number">` +
+      `<button class="ghost" id="byou"${p.id === B.pov ? ' disabled' : ''}>${p.id === B.pov ? 'This is you' : 'Play as this player'}</button><button class="ghost" id="brm">Remove</button>`;
+    $('#bnum').onchange = e => { bPush(); p.n = clamp(Math.round(+e.target.value) || 1, 1, 99); bSave(); bUI(); };
+    $('#byou').onclick = () => { B.pov = p.id; bSave(); bUI(); };
+    $('#brm').onclick = () => { bPush(); B.players = B.players.filter(q => q.id !== p.id); for (const f of B.frames) delete f.pos[p.id];
+      if (B.pov === p.id) B.pov = (B.players.find(q => q.t === 'b') || B.players[0] || {}).id; bsel = null; bSave(); bUI(); };
+  } else box.innerHTML = `<span>Tap a player to select them. You are <b>${me ? (me.t === 'b' ? 'Us' : 'Them') + ' #' + me.n : 'nobody yet'}</b>, the yellow ring.</span>`;
+}
+$('#bscn').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; bPush(); B = BSCN[b.dataset.k].make(); bt = 0; bsel = null; SQ.prev = false; bSave(); bUI(); });
+$('#bfr').addEventListener('click', e => { const b = e.target.closest('.fc'); if (b) { SQ.prev = false; bt = +b.dataset.k; bUI(); } });
+$('#bcap').onclick = () => { bPush(); const pos = {}; for (const id of [...B.players.map(p => p.id), 'ball']) pos[id] = bPos(id, bt).slice();
+  const k = Math.floor(bt + 1e-9) + 1; B.frames.splice(k, 0, {pos}); bt = k; SQ.prev = false; bSave(); bUI();
+  $('#bmsg').textContent = `Frame ${k + 1} captured as a copy. Drag players to where they go next.`; };
+$('#bdel').onclick = () => { if (bN() < 2) return; bPush(); const k = Math.round(bt); B.frames.splice(k, 1); bt = Math.min(k, bN() - 1); bSave(); bUI(); };
+$('#bplay').onclick = () => { if (bN() < 2) { $('#bmsg').textContent = 'Capture at least two frames to preview a move.'; return; } if (!SQ.prev && bt >= bN() - 1) bt = 0; SQ.prev = !SQ.prev; bUI(); };
+$('#bundo').onclick = () => { const h = bhist.pop(); if (!h) return; B = JSON.parse(h); bt = Math.min(Math.round(bt), bN() - 1); bSave(); bUI(); };
+for (const k in FORM) { $('#bfb').add(new Option(k, k)); $('#bfo').add(new Option(k, k)); }
+$('#bfb').value = '4-3-3'; $('#bfo').value = '4-4-2';
+const bApply = team => { bPush(); bt = Math.round(bt); bPlace(B, team, $(team === 'b' ? '#bfb' : '#bfo').value, B.frames[bt]); bSave(); bUI(); };
+$('#bab').onclick = () => bApply('b'); $('#bao').onclick = () => bApply('r');
+const bAdd = team => { bPush(); let i = 11; while (B.players.some(p => p.id === team + i)) i++;
+  const used = B.players.filter(p => p.t === team).map(p => p.n); let n = 12; while (used.includes(n)) n++;
+  const id = team + i; B.players.push({id, t: team, n, gk: false}); for (const f of B.frames) f.pos[id] = [team === 'b' ? 45 : 60, 34]; bsel = id; bSave(); bUI(); };
+$('#baddb').onclick = () => bAdd('b'); $('#baddo').onclick = () => bAdd('r');
+$('#bspf').onchange = e => { B.spf = clamp(+e.target.value || 1, .3, 5); bSave(); bUI(); };
+$('#bcopy').onclick = () => { const j = JSON.stringify(B);
+  (navigator.clipboard ? navigator.clipboard.writeText(j) : Promise.reject()).then(() => { $('#bmsg').textContent = 'Scenario JSON copied.'; }, () => { $('#bmsg').textContent = 'Copying is blocked here.'; }); };
+
+// 3D: the same stadium, players and camera as the drills
+const SQ = {t: 0, playing: false, speed: .5, fov: 75, track: true, prev: false, drill: false};
+const SPEEDS = [.1, .25, .5, 1];
+let SP = {}, spKey = '';
+function spSync() {
+  const key = B.players.map(p => p.id + p.t + (p.gk ? 1 : 0)).join();
+  if (key === spKey) return; spKey = key;
+  for (const id in SP) scene.remove(SP[id].g);
+  SP = {}; B.players.forEach((p, i) => { SP[p.id] = makePlayer(p.t === 'b' ? (p.gk ? 'ugk' : 'us') : (p.gk ? 'gk' : 'them'), i); });
+}
+function spClear() { for (const id in SP) scene.remove(SP[id].g); SP = {}; spKey = ''; }
+function spPose(t, dt, hide) {
+  const b = bPos('ball', t), bz = [b[0], b[1] - 34], h = .11 + bLoft(t);
+  for (const p of B.players) {
+    const s = SP[p.id]; if (!s) continue;
+    const q0 = bPos(p.id, t), q = [q0[0], q0[1] - 34];
+    s.g.position.set(q[0], 0, q[1]); s.g.visible = p.id !== hide;
+    const sp = s.prev && dt > 0 ? Math.min(dist(q, s.prev) / dt, 9) : 0;
+    s.g.rotation.y = -(sp > .4 ? Math.atan2(q[1] - s.prev[1], q[0] - s.prev[0]) : Math.atan2(bz[1] - q[1], bz[0] - q[0]));
+    s.ph += sp * dt * 3.4; const sw = Math.sin(s.ph) * Math.min(sp / 7, 1) * .75;
+    s.legs[0].rotation.z = sw; s.legs[1].rotation.z = -sw; s.arms[0].rotation.z = -sw * .8; s.arms[1].rotation.z = sw * .8;
+    s.prev = q;
+  }
+  ball.position.set(bz[0], h, bz[1]); ballSh.position.set(bz[0], .021, bz[1]);
+  return [bz[0], h, bz[1]];
+}
+function seqStep(now, dt) {
+  spSync();
+  const n = bN();
+  if (phase === 'build') {
+    if (SQ.prev && n > 1) { bt += dt / B.spf; if (bt >= n - 1) { bt = n - 1; SQ.prev = false; } bUI(); }
+    const a = now * .00006; cam.position.set(52.5 + Math.cos(a) * 62, 26, Math.sin(a) * 52); cam.lookAt(60, 0, 0);
+    spPose(bt, dt, null); bDraw(); return;
+  }
+  if (SQ.drill) { const D = dGet(), d = DIFF[diff]; SQ.t += dt * (SQ.t > D.fz - d.slow / B.spf ? d.sf : 1) / B.spf; if (SQ.t >= D.fz) { SQ.t = D.fz; dFreeze(); return; } }
+  else if (SQ.playing && n > 1) { SQ.t += dt * SQ.speed / B.spf; if (SQ.t >= n - 1) { SQ.t = n - 1; SQ.playing = false; sqPlayBtn(); } }
+  sqT();
+  const me = B.players.find(p => p.id === B.pov) || B.players[0]; if (!me) return; B.pov = me.id;
+  const bp = spPose(SQ.t, dt, me.id), m0 = bPos(me.id, SQ.t), y = [m0[0], m0[1] - 34];
+  const ang = Math.atan2(bp[2] - y[1], bp[0] - y[0]), far = Math.hypot(bp[2] - y[1], bp[0] - y[0]), k = Math.min(1, dt * 5);
+  if (SQ.track && !dragging && far > 1.2) { yaw += angDiff(ang, yaw) * k; pitch += (clamp(Math.atan2(bp[1] - 1.68, far), -.6, .35) - pitch) * k; }
+  const away = far > 1.2 && Math.abs(angDiff(yaw, ang)) > 1.0;
+  if (SQ.playing && away && !wasAway) { scans++; $('#scanN').textContent = scans; const el = $('#scans'); el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
+  wasAway = away;
+  cam.position.set(y[0], 1.68, y[1]);
+  v3.set(y[0] + Math.cos(yaw) * Math.cos(pitch), 1.68 + Math.sin(pitch), y[1] + Math.sin(yaw) * Math.cos(pitch)); cam.lookAt(v3);
+  sqMini(me);
+  if (scoreboard) drawScreen('PITCH IQ  ·  ' + String(B.name || 'Your scenario').toUpperCase());
+}
+const mini = $('#sqmini'), mx = mini.getContext('2d');
+function sqMini(me) {
+  const W2 = mini.clientWidth, H2 = mini.clientHeight; if (!W2) return;
+  const r = Math.min(devicePixelRatio || 1, 2); if (mini.width !== Math.round(W2 * r)) { mini.width = Math.round(W2 * r); mini.height = Math.round(H2 * r); }
+  const s = Math.min((W2 - 8) / 105, (H2 - 8) / 68), ox = (W2 - 105 * s) / 2, oy = (H2 - 68 * s) / 2, M = (x, y) => [ox + x * s, oy + y * s];
+  mx.setTransform(r, 0, 0, r, 0, 0); mx.fillStyle = 'rgba(8,18,12,.88)'; mx.fillRect(0, 0, W2, H2);
+  mx.fillStyle = '#287a3a'; mx.fillRect(ox, oy, 105 * s, 68 * s);
+  mx.strokeStyle = 'rgba(255,255,255,.65)'; mx.lineWidth = 1; mx.strokeRect(ox, oy, 105 * s, 68 * s);
+  mx.beginPath(); mx.moveTo(...M(52.5, 0)); mx.lineTo(...M(52.5, 68)); mx.stroke();
+  mx.strokeRect(...M(0, 13.84), 16.5 * s, 40.32 * s); mx.strokeRect(...M(88.5, 13.84), 16.5 * s, 40.32 * s);
+  const [px, py] = M(...bPos(me.id, SQ.t)), hf = 2 * Math.atan(Math.tan(cam.fov * Math.PI / 360) * cam.aspect);
+  mx.fillStyle = 'rgba(255,210,63,.28)'; mx.beginPath(); mx.moveTo(px, py); mx.arc(px, py, 40 * s, yaw - hf / 2, yaw + hf / 2); mx.closePath(); mx.fill();
+  for (const p of B.players) { const [x, y] = M(...bPos(p.id, SQ.t)); mx.fillStyle = p.id === me.id ? '#ffd23f' : bcol(p);
+    mx.beginPath(); mx.arc(x, y, p.id === me.id ? 4.5 : 3, 0, 7); mx.fill(); }
+  const [qx, qy] = M(...bPos('ball', SQ.t)); mx.fillStyle = '#fff'; mx.beginPath(); mx.arc(qx, qy, 2.5, 0, 7); mx.fill();
+}
+const ICON = {play: '<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>', pause: '<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>'};
+function sqPlayBtn() { $('#sqplay').innerHTML = SQ.playing ? ICON.pause : ICON.play; $('#sqplay').setAttribute('aria-label', SQ.playing ? 'Pause' : 'Play'); }
+function sqT() { const n = bN(), on = Math.abs(SQ.t - Math.round(SQ.t)) < .02;
+  $('#sqscrub').value = n > 1 ? Math.round(SQ.t / (n - 1) * 1000) : 0; $('#sqlbl').textContent = (on ? Math.round(SQ.t) + 1 : (SQ.t + 1).toFixed(1)) + ' / ' + n; }
+function sqUI() {
+  sqPlayBtn();
+  $('#sqspeed').innerHTML = SPEEDS.map(s => `<button aria-pressed="${s === SQ.speed}" data-s="${s}">${s}×</button>`).join('');
+  $('#sqtrack').setAttribute('aria-pressed', String(SQ.track));
+  $('#sqfov').value = SQ.fov; $('#sqfovv').textContent = SQ.fov + '°';
+  const sorted = [...B.players].sort((a, b) => a.t === b.t ? a.n - b.n : a.t === 'b' ? -1 : 1);
+  $('#sqchips').innerHTML = sorted.map(p => `<button class="pc${p.gk && p.t === 'r' ? ' dk' : ''}" data-id="${esc(p.id)}" style="--c:${bcol(p)}" aria-pressed="${p.id === B.pov}" aria-label="${p.t === 'b' ? 'Us' : 'Them'} number ${p.n}">${p.n}</button>`).join('');
+  const on = $('#sqchips [aria-pressed=true]'), row = $('#sqchips'); if (on) row.scrollLeft = on.offsetLeft - row.offsetLeft - row.clientWidth / 2 + 20;
+  sqT();
+}
+function seqHud() { const on = phase === 'seq' && !SQ.drill; $('#seqbar').style.display = on ? 'block' : 'none'; $('#sqmini').style.display = on ? 'block' : 'none';
+  if (phase === 'seq') $('#scen').textContent = B.name || 'Your scenario'; }
+function aimSeq() { const me = B.players.find(p => p.id === B.pov); if (!me) return; const m = bPos(me.id, SQ.t), b = bPos('ball', SQ.t);
+  yaw = Math.hypot(b[0] - m[0], b[1] - m[1]) > 1.2 ? Math.atan2(b[1] - m[1], b[0] - m[0]) : (me.t === 'b' ? 0 : Math.PI); pitch = -.08; yawT = null; }
+function openBuild() {
+  phase = 'build'; setHud(); for (const id in P) P[id].g.visible = false;
+  SQ.prev = false; bt = Math.min(Math.round(bt), bN() - 1); show('build'); bSize(); bUI();
+}
+function leaveBuild() { spClear(); SQ.prev = false; toMenu(); }
+function startSeq() {
+  if (!B.players.length) { $('#bmsg').textContent = 'Add some players first.'; return; }
+  bSave(); SQ.prev = false; SQ.drill = false; show(null); phase = 'seq'; SQ.t = 0; SQ.playing = bN() > 1; scans = 0; wasAway = false;
+  spSync(); aimSeq(); cam.fov = SQ.fov; cam.updateProjectionMatrix(); setHud(); sqUI();
+  $('#hint').textContent = 'Drag to look around. Tap a number to become that player.'; $('#hint').style.bottom = '250px'; $('#hint').style.display = 'block';
+  setTimeout(() => { if (phase === 'seq') $('#hint').style.display = 'none'; }, 4500);
+}
+$('#openBuild').onclick = openBuild;
+$('#bgo').onclick = startSeq;
+$('#bback').onclick = leaveBuild;
+$('#sqedit').onclick = () => { $('#hint').style.display = 'none'; $('#hint').style.bottom = ''; bt = Math.min(bN() - 1, Math.round(SQ.t)); resize(); openBuild(); };
+$('#sqplay').onclick = () => { if (!SQ.playing && SQ.t >= bN() - 1) { SQ.t = 0; scans = 0; $('#scanN').textContent = 0; } SQ.playing = !SQ.playing && bN() > 1; sqPlayBtn(); };
+$('#sqscrub').addEventListener('input', e => { SQ.playing = false; SQ.t = +e.target.value / 1000 * (bN() - 1); if (Math.abs(SQ.t - Math.round(SQ.t)) < .03) SQ.t = Math.round(SQ.t); sqPlayBtn(); });
+$('#sqspeed').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { SQ.speed = +b.dataset.s; sqUI(); } });
+$('#sqfov').addEventListener('input', e => { SQ.fov = +e.target.value; $('#sqfovv').textContent = SQ.fov + '°'; cam.fov = SQ.fov; cam.updateProjectionMatrix(); });
+$('#sqtrack').onclick = () => { SQ.track = !SQ.track; sqUI(); };
+$('#sqchips').addEventListener('click', e => { const b = e.target.closest('.pc'); if (!b) return; B.pov = b.dataset.id; wasAway = false; aimSeq(); bSave(); sqUI(); });
+addEventListener('keydown', e => { if (phase === 'seq' && !SQ.drill && e.code === 'Space') { e.preventDefault(); $('#sqplay').click(); } });
+addEventListener('resize', () => { if (phase === 'build') bSize(); });
+// ---------- drills from the board: freeze, decide, outcome, review (same engine as the built-in drills) ----------
+const DK = {pass: 'Pass', long: 'Long ball', chip: 'Chip', shot: 'Shoot', carry: 'Carry forward'};
+const dMe = () => B.players.find(p => p.id === B.pov);
+const dMates = () => { const me = dMe(); return me ? B.players.filter(p => p.t === me.t && p.id !== me.id) : []; };
+const dLabel = o => { const t = B.players.find(p => p.id === o.to); return o.k === 'shot' || o.k === 'carry' ? DK[o.k] : DK[o.k] + ' to #' + (t ? t.n : '?'); };
+function dDefault() {
+  const me = dMe(), fz = bN() - 1, at = id => B.frames[fz].pos[id], mates = dMates().filter(p => !p.gk), opts = [];
+  const fwd = [...mates].sort((a, b) => at(b.id)[0] - at(a.id)[0]);
+  const near = me ? [...mates].sort((a, b) => dist(at(a.id), at(me.id)) - dist(at(b.id), at(me.id))) : mates;
+  if (fwd[0]) opts.push({k: 'pass', to: fwd[0].id, v: 'right', note: ''});
+  if (near[0] && near[0] !== fwd[0]) opts.push({k: 'pass', to: near[0].id, v: 'ok', note: ''});
+  opts.push({k: 'carry', v: opts.length ? 'wrong' : 'right', note: ''});
+  return {fz, dir: 1, opts};
+}
+function dGet() {
+  if (!B.drill || !Array.isArray(B.drill.opts)) B.drill = dDefault();
+  B.drill.fz = clamp(B.drill.fz | 0, 0, bN() - 1); B.drill.dir = B.drill.dir === -1 ? -1 : 1; return B.drill;
+}
+function dCheck() {
+  const D = dGet(), me = dMe();
+  if (!me) return 'Pick YOU first: select a player and tap "Play as this player".';
+  if (D.opts.length < 2) return 'Add at least two options.';
+  if (D.opts.filter(o => o.v === 'right').length !== 1) return 'Mark exactly one option as the right decision.';
+  for (const o of D.opts) if (o.k !== 'shot' && o.k !== 'carry') { const t = B.players.find(p => p.id === o.to); if (!t || t.t !== me.t || t.id === me.id) return 'Every pass needs a teammate to receive it.'; }
+  return '';
+}
+function dUI() {
+  const D = dGet(), me = dMe(), mates = dMates();
+  $('#dfz').innerHTML = B.frames.map((_, k) => `<option value="${k}"${k === D.fz ? ' selected' : ''}>Frame ${k + 1}${k === bN() - 1 ? ' (last)' : ''}</option>`).join('');
+  $('#ddir').value = String(D.dir);
+  $('#dopts').innerHTML = D.opts.map((o, i) => `<div class="dop" data-i="${i}"><span class="dn">${i + 1}</span>` +
+    `<select data-f="k" aria-label="Option ${i + 1}: type">${Object.entries(DK).map(([k, l]) => `<option value="${k}"${k === o.k ? ' selected' : ''}>${l}</option>`).join('')}</select>` +
+    `<select data-f="to" aria-label="Option ${i + 1}: receiver"${o.k === 'shot' || o.k === 'carry' ? ' class="off"' : ''}><option value="">Receiver</option>${mates.map(p => `<option value="${esc(p.id)}"${p.id === o.to ? ' selected' : ''}>#${p.n}</option>`).join('')}</select>` +
+    `<select data-f="v" aria-label="Option ${i + 1}: verdict" class="v-${o.v}"><option value="right"${o.v === 'right' ? ' selected' : ''}>Right decision</option><option value="ok"${o.v === 'ok' ? ' selected' : ''}>Playable</option><option value="wrong"${o.v === 'wrong' ? ' selected' : ''}>Wrong</option></select>` +
+    `<button class="ghost dx" data-f="x" aria-label="Remove option ${i + 1}">✕</button>` +
+    `<input class="dnote" data-f="note" maxlength="220" placeholder="Coaching note shown after the choice (optional)" value="${esc(o.note || '')}"></div>`).join('');
+  $('#dadd').disabled = D.opts.length >= 4;
+  let m = dCheck();
+  if (!m) { const b = B.frames[D.fz].pos.ball, d = dist(b, B.frames[D.fz].pos[me.id]);
+    m = `YOU are ${me.t === 'b' ? 'blue' : 'red'} #${me.n}. Play runs to frame ${D.fz + 1}, then freezes` + (d > 3 ? ` with the ball moved to your feet (it is ${Math.round(d)} m away on the board).` : '.') +
+      ` Clock: ${DIFF[diff].label}, ${DIFF[diff].lim} s (change it on the menu).`; }
+  $('#dmsg').textContent = m;
+}
+$('#dfz').onchange = e => { dGet().fz = +e.target.value; bSave(); dUI(); };
+$('#ddir').onchange = e => { dGet().dir = +e.target.value; bSave(); dUI(); };
+$('#dadd').onclick = () => { const D = dGet(); if (D.opts.length >= 4) return; const m = dMates().find(p => !p.gk && !D.opts.some(o => o.to === p.id));
+  D.opts.push({k: 'pass', to: m ? m.id : '', v: 'wrong', note: ''}); bSave(); dUI(); };
+$('#dopts').addEventListener('change', e => { const row = e.target.closest('.dop'), f = e.target.dataset.f; if (!row || !f) return;
+  const D = dGet(), o = D.opts[+row.dataset.i];
+  if (f === 'v' && e.target.value === 'right') D.opts.forEach(x => { if (x.v === 'right') x.v = 'ok'; });
+  o[f] = e.target.value; bSave(); if (f !== 'note') dUI(); });
+$('#dopts').addEventListener('click', e => { const b = e.target.closest('.dx'); if (!b) return; dGet().opts.splice(+b.closest('.dop').dataset.i, 1); bSave(); dUI(); });
+function dBuild() {
+  const D = dGet(), me = dMe(), fz = D.fz, dir = D.dir, gx = dir > 0 ? 105 : 0;
+  const at = id => { const q = B.frames[fz].pos[id]; return [q[0], q[1] - 34]; }, y = at(me.id);
+  const kit = p => p.t === 'b' ? (p.gk ? 'ugk' : 'us') : (p.gk ? 'gk' : 'them');
+  const pl = B.players.filter(p => p.id !== me.id).map(p => [p.id, kit(p), p.t === me.t ? String(p.n) : '', at(p.id), at(p.id)]);
+  const opp = B.players.filter(p => p.t !== me.t), num = id => (B.players.find(p => p.id === id) || {}).n;
+  const lane = (a, b) => { let best = null;
+    for (const o of opp) { const q = at(o.id), dx = b[0] - a[0], dz = b[1] - a[1], L = dx * dx + dz * dz || 1;
+      const u = clamp(((q[0] - a[0]) * dx + (q[1] - a[1]) * dz) / L, .2, 1), c = [a[0] + dx * u, a[1] + dz * u], d = dist(q, c);
+      if (!best || d < best.d) best = {id: o.id, c, d}; }
+    return best || {id: null, c: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]}; };
+  const keeper = [...opp].sort((a, b) => dist(at(a.id), [gx, 0]) - dist(at(b.id), [gx, 0]))[0];
+  const rl = dLabel(D.opts.find(o => o.v === 'right'));
+  const opts = D.opts.map(o => {
+    const ok = o.v === 'wrong' ? 0 : 1, r = {l: dLabel(o), k: o.k, ok, q: {right: 95, ok: 60, wrong: 20}[o.v]};
+    let by = null;
+    if (o.k === 'shot') { r.gx = gx; r.end = [gx + dir * .4, clamp(y[1] * .25, -3, 3)]; if (!ok) { by = keeper ? keeper.id : null; r.cut = [gx - dir * 1.6, clamp(y[1] * .2, -3, 3)]; } }
+    else if (o.k === 'carry') { r.end = [clamp(y[0] + dir * 9, 1, 104), y[1]]; if (!ok) { const n = lane(y, r.end); by = n.id; r.cut = n.c; } }
+    else { const t = at(o.to); r.to = o.to; r.end = [clamp(t[0] + dir * 1.5, 0, 105), t[1]]; if (!ok) { const n = lane(y, t); by = n.id; r.cut = n.c; } }
+    if (by) r.by = by;
+    if (!ok && !r.cut) r.cut = r.end;
+    r.res = o.v === 'right' ? 'Right decision' : ok ? (o.k === 'shot' ? 'On target' : 'Ball kept') : ({shot: 'Saved', carry: 'Tackled'}[o.k] || 'Intercepted');
+    r.rt = o.v === 'right' ? 'That is the one your coach picked.' : ok ? 'Playable, but not the best option.' : by ? (o.k === 'shot' ? `Their #${num(by)} kept it out.` : `Their #${num(by)} got there first.`) : 'It did not come off.';
+    r.note = o.note || (o.v === 'right' ? 'This is the decision your coach set for this moment.' : (ok ? 'Playable, but your coach wanted: ' : 'Not this one. Your coach wanted: ') + rl + '.');
+    return r; });
+  return {id: 'custom', custom: 1, vi: 0, pos: 'Your scenario', name: B.name || 'Your scenario', q: '', text: '', T: 1, dribble: 1, you: {a: y, b: y}, pl, opts: shuffle(opts)};
+}
+function dClearP() { for (const id in P) scene.remove(P[id].g); P = {}; rings.forEach(r => scene.remove(r)); rings.length = 0; }
+function dFreeze() {
+  SQ.playing = false; SQ.drill = false;
+  const s = dBuild(); spClear(); dClearP(); sc = s;
+  sc.pl.forEach(([id, team, lab, a, b], k) => { P[id] = Object.assign(makePlayer(team, k), {id, team, lab, a, b}); });
+  sc.opts.forEach((o, n) => { o.n = n + 1;
+    const r = new THREE.Mesh(G.ring, new THREE.MeshBasicMaterial({color: 0xffd23f, transparent: true, opacity: .9, depthWrite: false})); r.visible = false; scene.add(r); rings.push(r); });
+  sc.best = sc.opts.reduce((a, o) => o.q > a.q ? o : a);
+  simT = sc.T; cur = null; outT = 0; off = [0, 0];
+  $('#hint').style.display = 'none'; $('#hint').style.bottom = ''; resize(); enterDecide();
+}
+function startDrill() {
+  const err = dCheck(); if (err) { openBuild(); $('#dmsg').textContent = err; return; }
+  dClearP(); cur = null; bannerAt = 0; $('#banner').style.display = 'none';
+  bSave(); SQ.prev = false; show(null); phase = 'seq'; SQ.drill = true; SQ.t = 0; SQ.playing = true; scans = 0; $('#scanN').textContent = 0; wasAway = false;
+  spSync(); aimSeq(); resize(); setHud();
+  $('#hint').textContent = 'Scan before the freeze: drag to look away from the ball.'; $('#hint').style.bottom = ''; $('#hint').style.display = 'block';
+  setTimeout(() => { if (phase === 'seq') $('#hint').style.display = 'none'; }, 4000);
+  if (dGet().fz === 0) dFreeze();
+}
+function editFromDrill() { dClearP(); bt = dGet().fz; openBuild(); }
+$('#bdrill').onclick = startDrill;
+
 load(0); renderMenu(); show('menu'); setHud();
 requestAnimationFrame(frame);
 }
